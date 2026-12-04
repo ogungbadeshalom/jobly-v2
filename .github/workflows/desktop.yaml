@@ -68,7 +68,7 @@ jobs:
           # 404 on no-releases prints a JSON error body — grep keeps only a
           # clean semver tag, anything else means "no live release"
           LATEST=$( (gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.tag_name // empty' 2>/dev/null || true) \
-            | grep -oE '^v?[0-9]+\.[0-9]+\.[0-9]+$' | head -1) || LATEST=""
+            | grep -oE '[0-9]+\.[0-9]+\.[0-9]+$' | head -1) || LATEST=""
           # ^ grep exits 1 when no live release exists — pipefail would kill the
           # step; LATEST="" is the "first build" case and the gate passes.
           echo "building v$VER; live release: ${LATEST:-none}"
