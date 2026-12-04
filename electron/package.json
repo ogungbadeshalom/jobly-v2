@@ -1,0 +1,59 @@
+{
+  "name": "jobly-electron",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Jobly Electron shell dependencies (kept separate from the server tree)",
+  "license": "MIT",
+  "type": "module",
+  "main": "main.mjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.jobly.app",
+    "productName": "Jobly",
+    "files": ["main.mjs", "package.json"],
+    "extraResources": [
+      {
+        "from": "../server/dist-packaged/",
+        "to": "server",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "../frontend/dist/",
+        "to": "server/frontend-dist",
+        "filter": ["**/*"]
+      }
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "asarUnpack": [],
+    "linux": {
+      "target": ["AppImage"],
+      "category": "Office"
+    },
+    "win": {
+      "target": ["nsis"],
+      "nsis": {
+        "oneClick": false,
+        "allowToChangeInstallationDirectory": true
+      }
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "ogungbadeshalom",
+        "repo": "jobly-v2"
+      }
+    ]
+  }
+}

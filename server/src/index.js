@@ -13,7 +13,7 @@ const app = createApp({ enableLogger: true });
 
 // Serve static files in production
 if (process.env.NODE_ENV === "production") {
-  const distPath = resolve(process.cwd(), "../frontend/dist");
+  const distPath = resolve(process.cwd(), process.env.FRONTEND_DIST || "../frontend/dist");
   console.log(`Serving static files from ${distPath}`);
   app.use("/*", serveStatic({ root: distPath }));
 

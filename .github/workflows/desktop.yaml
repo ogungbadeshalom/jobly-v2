@@ -1,0 +1,150 @@
+name: Jobly v2 desktop build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+concurrency:
+  group: jobly-v2-desktop-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  desktop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+
+      # Frontend
+      - name: Install frontend deps
+        working-directory: frontend
+        run: bun install --frozen-lockfile
+      - name: Build frontend
+        working-directory: frontend
+        run: NODE_ENV=production bun run build
+
+      # Server: source + production deps ship as-is; bun binary downloaded per-platform
+      - name: Install server deps (production only)
+        working-directory: server
+        run: bun install --frozen-lockfile --production
+
+      - name: Download Bun runtime for targets
+        run: |
+          BUN_VER=1.4.5
+          mkdir -p server/bun
+          curl -fsSL -o bun-win.zip "https://github.com/oven-sh/bun/releases/download/bun-v${BUN_VER}/bun-windows-x64.zip"
+          unzip -q -j bun-win.zip "*/bun.exe" -d server/bun
+          mv server/bun/bun.exe server/bun/bun.exe
+          curl -fsSL -o bun-linux.zip "https://github.com/oven-sh/bun/releases/download/bun-v${BUN_VER}/bun-linux-x64.zip"
+          unzip -q -j bun-linux.zip "*/bun" -d server/bun
+          mv server/bun/bun server/bun/bun 2>/dev/null || true
+          chmod +x server/bun/bun 2>/dev/null || true
+          ls -la server/bun/
+
+      - name: Stage frontend into server/frontend-dist
+        run: |
+          rm -rf server/frontend-dist
+          mkdir -p server/frontend-dist
+          cp -r frontend/dist/* server/frontend-dist/
+
+      # Version gate: electron-updater only prompts when version INCREASES.
+      - name: Version must be a bump over the live release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER=$(node -p "require('./electron/package.json').version")
+          LATEST=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.tag_name // ""' 2>/dev/null | sed 's/^v//')
+          echo "building v$VER; live release: ${LATEST:-none}"
+          if [ -z "$LATEST" ]; then echo "first build — gate passes"; exit 0; fi
+          HI=$(printf '%s\n%s\n' "$VER" "$LATEST" | sort -V | tail -1)
+          if [ "$HI" != "$VER" ]; then
+            echo "::error::v$VER is not a bump over live v$LATEST — auto-update would never prompt. Bump electron/package.json."
+            exit 1
+          fi
+          echo "v$VER > v$LATEST — gate passes"
+
+      # Electron shell
+      - name: Install electron deps
+        working-directory: electron
+        run: npm ci --no-audit --no-fund
+
+      - name: Build + publish (Linux AppImage, Windows NSIS)
+        working-directory: electron
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npx electron-builder --linux AppImage --win nsis --publish always
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: jobly-v2-desktop
+          path: electron/release/*
+          retention-days: 14
+          if-no-files-found: warn
+
+  windows-smoke:
+    runs-on: windows-latest
+    needs: desktop
+    steps:
+      - name: Download installer artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: jobly-v2-desktop
+          path: installer
+
+      - name: Locate installer
+        id: find
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem "installer" -Filter "*.exe" -Recurse | Select-Object -First 1
+          if (-not $exe) { throw "no .exe in artifact" }
+          "path=$($exe.FullName)" >> $env:GITHUB_OUTPUT
+
+      - name: Install Jobly (NSIS silent)
+        shell: pwsh
+        run: Start-Process -FilePath "${{ steps.find.outputs.path }}" -ArgumentList "/S" -Wait
+
+      - name: Boot Jobly and wait for embedded server (port 3487)
+        shell: pwsh
+        run: |
+          $jobly = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Filter "Jobly.exe" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (-not $jobly) { throw "Jobly.exe not found after install" }
+          Start-Process -FilePath $jobly.FullName
+          $ok = $false
+          foreach ($i in 1..60) {
+            try {
+              $r = Invoke-WebRequest -Uri "http://127.0.0.1:3487/" -UseBasicParsing -TimeoutSec 3
+              if ($r.StatusCode -eq 200) { $ok = $true; Write-Host "Embedded server up after $($i*5)s"; break }
+            } catch { }
+            Start-Sleep 5
+          }
+          if (-not $ok) { throw "server never came up on 3487" }
+
+      - name: Screenshot the running app
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.Windows.Forms
+          Add-Type -AssemblyName System.Drawing
+          Start-Sleep 5
+          $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          $bmp = New-Object System.Drawing.Bitmap $b.Width, $b.Height
+          $g = [System.Drawing.Graphics]::FromImage($bmp)
+          $g.CopyFromScreen(0, 0, 0, 0, $bmp.Size)
+          $bmp.Save("$env:GITHUB_WORKSPACE\jobly-smoke.png")
+          Write-Host "screenshot saved"
+
+      - name: Upload screenshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: jobly-v2-windows-smoke
+          path: jobly-smoke.png
+          retention-days: 14
