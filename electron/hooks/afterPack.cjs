@@ -14,12 +14,8 @@ const path = require("path");
 
 exports.default = async function afterPack(context) {
   if (context.electronPlatformName !== "win32") return;
-  const src = path.join(
-    context.packager.appInfo.projectDir,
-    "server",
-    "bun",
-    "bun-win.exe"
-  );
+  const projectDir = context.packager.projectDir || context.packager.appInfo.projectDir;
+  const src = path.join(projectDir, "server", "bun", "bun-win.exe");
   const destDir = path.join(context.appOutDir, "resources", "server", "bun");
   const dest = path.join(destDir, "bun.exe");
   if (!fs.existsSync(src)) {
