@@ -11,7 +11,9 @@
     "dist": "electron-builder"
   },
   "dependencies": {
-    "electron-updater": "^6.8.11"
+    "electron-updater": "^6.8.11",
+    "http-proxy-agent": "^9.1.0",
+    "https-proxy-agent": "^9.1.0"
   },
   "devDependencies": {
     "electron": "33.4.11",
@@ -20,17 +22,24 @@
   "build": {
     "appId": "com.jobly.app",
     "productName": "Jobly",
-    "files": ["main.mjs", "package.json"],
+    "files": [
+      "main.mjs",
+      "package.json"
+    ],
     "extraResources": [
       {
         "from": "../server/dist-packaged/",
         "to": "server",
-        "filter": ["**/*"]
+        "filter": [
+          "**/*"
+        ]
       },
       {
         "from": "../frontend/dist/",
         "to": "server/frontend-dist",
-        "filter": ["**/*"]
+        "filter": [
+          "**/*"
+        ]
       }
     ],
     "directories": {
@@ -38,11 +47,15 @@
     },
     "asarUnpack": [],
     "linux": {
-      "target": ["AppImage"],
+      "target": [
+        "AppImage"
+      ],
       "category": "Office"
     },
     "win": {
-      "target": ["nsis"]
+      "target": [
+        "nsis"
+      ]
     },
     "nsis": {
       "oneClick": false,
