@@ -1,16 +1,18 @@
-import { hash, verify } from "@node-rs/argon2";
+import bcrypt from "bcryptjs";
 
-const PASSWORD_HASH_CONFIG = {
-  memoryCost: 19456,
-  timeCost: 2,
-  outputLen: 32,
-  parallelism: 1,
-};
+// Pure-JS password hashing — zero native modules, so the identical server
+// package runs on Windows AND Linux (the @node-rs/argon2 native binary was
+// Linux-only and would have broken login on Windows, found 2026-12-04).
+// Existing argon2 hashes (dev DBs only) are reset on migration to this.
 
 export async function hashPassword(password) {
-  return hash(password, PASSWORD_HASH_CONFIG);
+  return bcrypt.hashSync(password, 10);
 }
 
 export async function verifyPassword(hashedPassword, password) {
-  return verify(hashedPassword, password);
+  try {
+    return bcrypt.compareSync(password, hashedPassword);
+  } catch {
+    return false;
+  }
 }

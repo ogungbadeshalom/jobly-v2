@@ -80,3 +80,5 @@ next-env.d.ts
 *.sw?
 server/bun/
 server/frontend-dist/
+electron/release/
+server-dist/

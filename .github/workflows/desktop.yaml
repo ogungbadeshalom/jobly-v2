@@ -44,7 +44,7 @@ jobs:
           BUN_VER=1.4.5
           mkdir -p server/bun
           curl -fsSL -o bun-win.zip "https://github.com/oven-sh/bun/releases/download/bun-v${BUN_VER}/bun-windows-x64.zip"
-          unzip -q -j bun-win.zip "*/bun.exe" -d server/bun
+          unzip -q -j bun-win.zip "*/bun.exe" -d server/bun && mv server/bun/bun.exe server/bun/bun-win.exe
           curl -fsSL -o bun-linux.zip "https://github.com/oven-sh/bun/releases/download/bun-v${BUN_VER}/bun-linux-x64.zip"
           unzip -q -j bun-linux.zip "*/bun" -d server/bun-linux
           mv server/bun-linux/bun server/bun/bun
@@ -88,6 +88,19 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq wine wine32 2>/dev/null || sudo apt-get install -y -qq wine
           wine --version
+
+      # Build the packaged server layout (server-dist): source + production
+      # node_modules (workspace root — bun hoists) + frontend-dist + bun runtime.
+      # The Windows bun binary is bundled by the electron afterPack hook.
+      - name: Build server-dist (packaged server layout)
+        run: |
+          mkdir -p server-dist
+          rsync -a --exclude data --exclude test --exclude tests --exclude .env --exclude "bun-linux*" --exclude "bun-win*" server/src server/package.json server-dist/
+          rsync -a node_modules/ server-dist/node_modules/
+          cp -r frontend/dist server-dist/frontend-dist
+          mkdir -p server-dist/bun
+          cp server/bun/bun server-dist/bun/bun
+          du -sh server-dist | cut -f1
 
       # Electron shell
       - name: Install electron deps

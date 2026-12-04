@@ -1,6 +1,6 @@
 {
   "name": "jobly-electron",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Jobly Electron shell dependencies (kept separate from the server tree)",
   "license": "MIT",
@@ -24,24 +24,15 @@
     "productName": "Jobly",
     "files": [
       "main.mjs",
-      "package.json"
+      "package.json",
+      "hooks/**/*"
     ],
     "extraResources": [
       {
-        "from": "../server/",
+        "from": "../server-dist/",
         "to": "server",
         "filter": [
-          "**/*",
-          "!node_modules/.cache/**",
-          "!data/**",
-          "!test/**",
-          "!tests/**",
-          "!.env",
-          "!.env.*",
-          "!bun-win.zip",
-          "!bun-linux.zip",
-          "!bun-linux/**",
-          "!frontend-dist/.gitkeep"
+          "**/*"
         ]
       }
     ],
@@ -70,6 +61,7 @@
         "owner": "ogungbadeshalom",
         "repo": "jobly-v2"
       }
-    ]
+    ],
+    "afterPack": "hooks/afterPack.js"
   }
 }
