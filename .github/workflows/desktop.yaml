@@ -42,11 +42,11 @@ jobs:
           mkdir -p server/bun
           curl -fsSL -o bun-win.zip "https://github.com/oven-sh/bun/releases/download/bun-v${BUN_VER}/bun-windows-x64.zip"
           unzip -q -j bun-win.zip "*/bun.exe" -d server/bun
-          mv server/bun/bun.exe server/bun/bun.exe
           curl -fsSL -o bun-linux.zip "https://github.com/oven-sh/bun/releases/download/bun-v${BUN_VER}/bun-linux-x64.zip"
-          unzip -q -j bun-linux.zip "*/bun" -d server/bun
-          mv server/bun/bun server/bun/bun 2>/dev/null || true
-          chmod +x server/bun/bun 2>/dev/null || true
+          unzip -q -j bun-linux.zip "*/bun" -d server/bun-linux
+          mv server/bun-linux/bun server/bun/bun
+          chmod +x server/bun/bun
+          rmdir server/bun-linux 2>/dev/null || true
           ls -la server/bun/
 
       - name: Stage frontend into server/frontend-dist
