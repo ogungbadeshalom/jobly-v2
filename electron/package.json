@@ -28,17 +28,20 @@
     ],
     "extraResources": [
       {
-        "from": "../server/dist-packaged/",
+        "from": "../server/",
         "to": "server",
         "filter": [
-          "**/*"
-        ]
-      },
-      {
-        "from": "../frontend/dist/",
-        "to": "server/frontend-dist",
-        "filter": [
-          "**/*"
+          "**/*",
+          "!node_modules/.cache/**",
+          "!data/**",
+          "!test/**",
+          "!tests/**",
+          "!.env",
+          "!.env.*",
+          "!bun-win.zip",
+          "!bun-linux.zip",
+          "!bun-linux/**",
+          "!frontend-dist/.gitkeep"
         ]
       }
     ],

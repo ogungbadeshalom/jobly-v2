@@ -165,3 +165,13 @@ jobs:
           name: jobly-v2-windows-smoke
           path: jobly-smoke.png
           retention-days: 14
+
+      - name: Upload boot log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jobly-v2-smoke-diagnostics
+          path: |
+            $env:USERPROFILE\AppData\Roaming\jobly-electron\jobly-boot.log
+          if-no-files-found: ignore
+          retention-days: 14
