@@ -1,0 +1,30 @@
+{
+  "status": "done",
+  "runId": "run-mx8vjj6v-n5jl",
+  "pid": 990341,
+  "startedAt": "2026-12-04T11:02:18.034Z",
+  "finishedAt": "2026-12-04T11:02:32.577Z",
+  "total": 1,
+  "done": 1,
+  "current": null,
+  "recentLog": [
+    "run run-mx8vjj6v-n5jl started: 1 job(s), submit=OFF (prepare-only)",
+    "form-present: false (NO)",
+    "no application form on this page — marking skipped (apply happens off-site)"
+  ],
+  "results": [
+    {
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/2d0016e0-3cc2-4ec7-b164-bc2b83990fb6",
+      "ok": false,
+      "status": "skipped",
+      "log": [
+        "form-present: false (NO)",
+        "no application form on this page — marking skipped (apply happens off-site)"
+      ],
+      "title": "Forward Deployed Engineer - Software Engineer - United Kingdom"
+    }
+  ],
+  "skipped": [],
+  "note": null,
+  "error": null
+}

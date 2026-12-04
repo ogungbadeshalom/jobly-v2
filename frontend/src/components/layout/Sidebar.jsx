@@ -15,6 +15,7 @@ import {
   ChevronDown,
   ChevronRight,
   Folder,
+  Briefcase,
   FolderPlus,
   PanelLeftClose,
   Pin,
@@ -547,6 +548,15 @@ const Sidebar = () => {
 
         {/* Primary Actions */}
         <div className="flex flex-col gap-4 px-6">
+          {/* Jobs — Jobly core */}
+          <button
+            onClick={() => navigate("/jobs")}
+            className={`flex w-full transform items-center justify-center gap-2 rounded-xl px-4 py-2.5 font-medium shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl ${pathname === "/jobs" ? "bg-indigo-600 text-white" : "btn btn-primary"}`}
+            title="Jobs">
+            <Briefcase size={18} />
+            <span>Jobs</span>
+          </button>
+
           {/* New Chat */}
           <button
             onClick={handleNewChat}

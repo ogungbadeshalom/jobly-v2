@@ -76,11 +76,12 @@ function buildChildEnv({ runId, jobs, profile }) {
   return env;
 }
 
-// Spawn the runner child. Dev: bun runs the .cjs directly. Packaged:
-// Electron binary as pure Node (JOBLY_NODE_BIN + ELECTRON_RUN_AS_NODE),
-// same pattern as v1 — portable to Windows with no system Node.
-export function spawnAgentRun({ jobs, profile, db: jdb }) {
-  const runId = `run-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
+// Spawn the runner child. runId comes from the route (it owns the DB row).
+// Dev: bun runs the .cjs directly. Packaged: Electron binary as pure Node
+// (JOBLY_NODE_BIN + ELECTRON_RUN_AS_NODE), same pattern as v1 — portable to
+// Windows with no system Node.
+export function spawnAgentRun({ runId: externalRunId, jobs, profile, db: jdb }) {
+  const runId = externalRunId || `run-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
   fs.mkdirSync(RUNS_DIR, { recursive: true });
   const stateFile = path.join(RUNS_DIR, `${runId}.state.json`);
 

@@ -123,6 +123,7 @@ export function createJoblyRouter({ jdb: injectedDb } = {}) {
       url: j.url, title: j.title, company: j.company, source: j.source,
     }));
     const { pid } = spawnAgentRun({
+      runId,
       jobs: childJobs,
       profile: {
         fullName: profile.full_name,

@@ -17,6 +17,7 @@ const Login = lazy(() => import("@/pages/public/Login"));
 const Chat = lazy(() => import("@/pages/authenticated/Chat"));
 const Admin = lazy(() => import("@/pages/authenticated/Admin"));
 const Settings = lazy(() => import("@/pages/authenticated/Settings"));
+const Jobs = lazy(() => import("@/pages/authenticated/Jobs"));
 const Import = lazy(() => import("@/pages/authenticated/Import"));
 const Folder = lazy(() => import("@/pages/authenticated/Folder"));
 const Gallery = lazy(() => import("@/pages/authenticated/Gallery"));
@@ -139,6 +140,16 @@ const settingsRoute = createRoute({
   ),
 });
 
+const jobsRoute = createRoute({
+  getParentRoute: () => protectedRoute,
+  path: "/jobs",
+  component: () => (
+    <Suspense fallback={<LoadingSpinner />}>
+      <Jobs />
+    </Suspense>
+  ),
+});
+
 const importRoute = createRoute({
   getParentRoute: () => protectedRoute,
   path: "/import",
@@ -181,6 +192,7 @@ const routeTree = rootRoute.addChildren([
     chatRoute,
     adminRoute,
     settingsRoute,
+    jobsRoute,
     importRoute,
     folderRoute,
     galleryRoute,
