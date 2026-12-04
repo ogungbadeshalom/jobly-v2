@@ -77,6 +77,15 @@ jobs:
           fi
           echo "v$VER > v$LATEST — gate passes"
 
+      # Wine is needed for the Windows NSIS/rcedit steps on a Linux runner
+      # (v1 verified: host runner + wine beats the container checkout issues)
+      - name: Install wine
+        run: |
+          sudo dpkg --add-architecture i386
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq wine wine32 2>/dev/null || sudo apt-get install -y -qq wine
+          wine --version
+
       # Electron shell
       - name: Install electron deps
         working-directory: electron
