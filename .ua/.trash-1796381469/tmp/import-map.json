@@ -1,0 +1,492 @@
+{
+  "scriptCompleted": true,
+  "stats": {
+    "filesScanned": 245,
+    "filesWithImports": 56,
+    "totalEdges": 180
+  },
+  "failures": [],
+  "importMap": {
+    ".dockerignore": [],
+    ".gitleaks.toml": [],
+    ".oxlintrc.json": [],
+    ".prettierignore": [],
+    "AGENTS.md": [],
+    "CLAUDE.md": [],
+    "CONTRIBUTING.md": [],
+    "Caddyfile": [],
+    "Dockerfile": [],
+    "README.md": [],
+    "bunfig.toml": [],
+    "docker-compose.caddy.yml": [],
+    "docker-compose.yml": [],
+    "fly.toml": [],
+    "frontend/index.html": [],
+    "frontend/jsconfig.json": [],
+    "frontend/package.json": [],
+    "frontend/public/sounds/.gitkeep": [],
+    "frontend/src/App.jsx": [
+      "frontend/src/router.jsx",
+      "frontend/src/state/useThemeStore.js"
+    ],
+    "frontend/src/components/admin/AddProviderModal.jsx": [],
+    "frontend/src/components/admin/ConnectionsTab.jsx": [
+      "frontend/src/components/admin/EditProviderModal.jsx"
+    ],
+    "frontend/src/components/admin/CreateUserModal.jsx": [],
+    "frontend/src/components/admin/CustomizeTab.jsx": [
+      "frontend/src/components/admin/MemoryAdminSection.jsx",
+      "frontend/src/components/admin/WebSearchSection.jsx"
+    ],
+    "frontend/src/components/admin/DeleteUserModal.jsx": [],
+    "frontend/src/components/admin/EditProviderModal.jsx": [],
+    "frontend/src/components/admin/EditUserRoleModal.jsx": [],
+    "frontend/src/components/admin/InvitesPanel.jsx": [],
+    "frontend/src/components/admin/MemoryAdminSection.jsx": [],
+    "frontend/src/components/admin/ModelsTab.jsx": [],
+    "frontend/src/components/admin/PullModelModal.jsx": [],
+    "frontend/src/components/admin/ResetPasswordModal.jsx": [],
+    "frontend/src/components/admin/UsersTab.jsx": [
+      "frontend/src/components/admin/InvitesPanel.jsx"
+    ],
+    "frontend/src/components/admin/WebSearchSection.jsx": [],
+    "frontend/src/components/auth/AuthPage.jsx": [],
+    "frontend/src/components/chat/ChatInterface.jsx": [
+      "frontend/src/components/chat/InputArea.jsx",
+      "frontend/src/components/chat/MessageList.jsx",
+      "frontend/src/components/chat/ModelSelector.jsx",
+      "frontend/src/components/chat/VoiceSettings.jsx",
+      "frontend/src/components/chat/VoiceStatusIndicator.jsx"
+    ],
+    "frontend/src/components/chat/ChatMemoryButton.jsx": [],
+    "frontend/src/components/chat/FilePreviewList.jsx": [],
+    "frontend/src/components/chat/InputArea.jsx": [
+      "frontend/src/components/chat/ChatMemoryButton.jsx",
+      "frontend/src/components/chat/FilePreviewList.jsx"
+    ],
+    "frontend/src/components/chat/MessageAttachment.jsx": [],
+    "frontend/src/components/chat/MessageItem.jsx": [
+      "frontend/src/components/chat/MessageAttachment.jsx",
+      "frontend/src/components/chat/ModelAvatar.jsx",
+      "frontend/src/components/chat/SearchStatus.jsx",
+      "frontend/src/components/chat/SourceCitations.jsx"
+    ],
+    "frontend/src/components/chat/MessageList.jsx": [
+      "frontend/src/components/chat/MessageItem.jsx"
+    ],
+    "frontend/src/components/chat/ModelAvatar.jsx": [],
+    "frontend/src/components/chat/ModelSelector.jsx": [],
+    "frontend/src/components/chat/SearchStatus.jsx": [],
+    "frontend/src/components/chat/SourceCitations.jsx": [],
+    "frontend/src/components/chat/VoiceSettings.jsx": [],
+    "frontend/src/components/chat/VoiceStatusIndicator.jsx": [],
+    "frontend/src/components/gallery/GalleryView.jsx": [],
+    "frontend/src/components/imagegen/InspirationPanel.jsx": [],
+    "frontend/src/components/imagegen/PromptToolsModal.jsx": [],
+    "frontend/src/components/layout/ChatContextMenu.jsx": [],
+    "frontend/src/components/layout/IndexRouteGuard.jsx": [],
+    "frontend/src/components/layout/MainLayout.jsx": [
+      "frontend/src/components/layout/UpdateBanner.jsx"
+    ],
+    "frontend/src/components/layout/MoveToFolderModal.jsx": [],
+    "frontend/src/components/layout/Sidebar.jsx": [
+      "frontend/src/components/layout/ChatContextMenu.jsx",
+      "frontend/src/components/layout/MoveToFolderModal.jsx"
+    ],
+    "frontend/src/components/layout/SidebarToolbar.jsx": [],
+    "frontend/src/components/layout/UpdateBanner.jsx": [],
+    "frontend/src/components/markdown/MarkdownRenderer.jsx": [],
+    "frontend/src/components/settings/FontSelector.jsx": [],
+    "frontend/src/components/settings/MemorySection.jsx": [],
+    "frontend/src/components/settings/ThemeSelector.jsx": [],
+    "frontend/src/components/ui/Avatar.jsx": [],
+    "frontend/src/components/ui/Chip.jsx": [],
+    "frontend/src/components/ui/ErrorBanner.jsx": [],
+    "frontend/src/components/ui/Modal.jsx": [],
+    "frontend/src/components/ui/ProviderBadge.jsx": [],
+    "frontend/src/components/ui/ProviderLogo.jsx": [],
+    "frontend/src/components/ui/Radio.jsx": [],
+    "frontend/src/components/ui/Switch.jsx": [],
+    "frontend/src/components/ui/ThemeToggle.jsx": [],
+    "frontend/src/components/ui/ToolbarGroup.jsx": [],
+    "frontend/src/components/ui/UserMenu.jsx": [],
+    "frontend/src/components/ui/button.jsx": [
+      "frontend/src/components/ui/link.jsx"
+    ],
+    "frontend/src/components/ui/dropdown.jsx": [
+      "frontend/src/components/ui/link.jsx"
+    ],
+    "frontend/src/components/ui/link.jsx": [],
+    "frontend/src/components/ui/text.jsx": [
+      "frontend/src/components/ui/link.jsx"
+    ],
+    "frontend/src/components/ui/textarea.jsx": [],
+    "frontend/src/constants/voiceStateConfig.js": [],
+    "frontend/src/hooks/queryKeys.js": [],
+    "frontend/src/hooks/useChat.js": [
+      "frontend/src/hooks/useChatPersistence.js",
+      "frontend/src/hooks/useChatStream.js"
+    ],
+    "frontend/src/hooks/useChatActions.js": [],
+    "frontend/src/hooks/useChatNavigation.js": [],
+    "frontend/src/hooks/useChatPersistence.js": [
+      "frontend/src/hooks/useChatsQuery.js"
+    ],
+    "frontend/src/hooks/useChatStream.js": [],
+    "frontend/src/hooks/useChatVoice.js": [],
+    "frontend/src/hooks/useChatsQuery.js": [
+      "frontend/src/hooks/queryKeys.js"
+    ],
+    "frontend/src/hooks/useFileDragDrop.js": [],
+    "frontend/src/hooks/useFileUploader.js": [],
+    "frontend/src/hooks/useFolders.js": [
+      "frontend/src/hooks/queryKeys.js"
+    ],
+    "frontend/src/hooks/useImageGallery.js": [
+      "frontend/src/hooks/queryKeys.js"
+    ],
+    "frontend/src/hooks/useImageGeneration.js": [],
+    "frontend/src/hooks/useIsMobile.js": [],
+    "frontend/src/hooks/useKeyboardShortcuts.js": [
+      "frontend/src/hooks/useChatNavigation.js",
+      "frontend/src/hooks/useChatsQuery.js",
+      "frontend/src/hooks/useIsMobile.js"
+    ],
+    "frontend/src/hooks/useMemoryStatus.js": [
+      "frontend/src/hooks/queryKeys.js",
+      "frontend/src/hooks/useChatsQuery.js"
+    ],
+    "frontend/src/hooks/usePromptTools.js": [],
+    "frontend/src/hooks/useReturnToChat.js": [
+      "frontend/src/hooks/useChatNavigation.js",
+      "frontend/src/hooks/useChatsQuery.js"
+    ],
+    "frontend/src/hooks/useSidebarState.js": [
+      "frontend/src/hooks/useChatNavigation.js",
+      "frontend/src/hooks/useChatsQuery.js",
+      "frontend/src/hooks/useIsMobile.js"
+    ],
+    "frontend/src/hooks/useUpdateCheck.js": [],
+    "frontend/src/hooks/useVoice.js": [
+      "frontend/src/hooks/voice/useSpeechRecognition.js",
+      "frontend/src/hooks/voice/useTextToSpeech.js",
+      "frontend/src/hooks/voice/useVoiceSelection.js"
+    ],
+    "frontend/src/hooks/voice/useSpeechRecognition.js": [],
+    "frontend/src/hooks/voice/useTextToSpeech.js": [],
+    "frontend/src/hooks/voice/useVoiceSelection.js": [],
+    "frontend/src/lib/adminClient.js": [],
+    "frontend/src/lib/adminOnboarding.js": [],
+    "frontend/src/lib/api.js": [],
+    "frontend/src/lib/authClient.js": [],
+    "frontend/src/lib/chatSort.js": [],
+    "frontend/src/lib/chatsClient.js": [],
+    "frontend/src/lib/download.js": [],
+    "frontend/src/lib/errorHandler.js": [],
+    "frontend/src/lib/formatters.js": [],
+    "frontend/src/lib/messageShape.js": [
+      "frontend/src/lib/messageUtils.js"
+    ],
+    "frontend/src/lib/messageUtils.js": [],
+    "frontend/src/lib/providerUtils.js": [],
+    "frontend/src/lib/providersClient.js": [],
+    "frontend/src/lib/search.js": [],
+    "frontend/src/lib/shiki.js": [],
+    "frontend/src/lib/tokenStats.js": [],
+    "frontend/src/main.jsx": [
+      "frontend/src/App.jsx",
+      "frontend/src/styles/index.css"
+    ],
+    "frontend/src/pages/authenticated/Admin.jsx": [],
+    "frontend/src/pages/authenticated/Chat.jsx": [],
+    "frontend/src/pages/authenticated/Folder.jsx": [],
+    "frontend/src/pages/authenticated/Gallery.jsx": [],
+    "frontend/src/pages/authenticated/Import.jsx": [],
+    "frontend/src/pages/authenticated/Settings.jsx": [],
+    "frontend/src/pages/public/Login.jsx": [],
+    "frontend/src/router.jsx": [],
+    "frontend/src/state/useAppSettings.js": [],
+    "frontend/src/state/useAuthState.js": [
+      "frontend/src/App.jsx",
+      "frontend/src/lib/authClient.js"
+    ],
+    "frontend/src/state/useThemeStore.js": [],
+    "frontend/src/state/useUiState.js": [],
+    "frontend/src/styles/custom.css": [],
+    "frontend/src/styles/index.css": [],
+    "frontend/src/styles/tailwind.css": [],
+    "frontend/src/utils/importConversation.js": [],
+    "frontend/src/utils/voice/browserSupport.js": [],
+    "frontend/src/utils/voice/errorHandler.js": [],
+    "frontend/vite.config.js": [],
+    "frontend/vitest.config.js": [],
+    "oneclick-deploy-notes.md": [],
+    "package.json": [],
+    "packages/shared/package.json": [],
+    "packages/shared/src/constants/config.js": [],
+    "packages/shared/src/constants/database.js": [],
+    "packages/shared/src/constants/export.js": [],
+    "packages/shared/src/constants/files.js": [],
+    "packages/shared/src/constants/folders.js": [],
+    "packages/shared/src/constants/imageGeneration.js": [],
+    "packages/shared/src/constants/import.js": [],
+    "packages/shared/src/constants/prompts.js": [],
+    "packages/shared/src/constants/providers.js": [],
+    "packages/shared/src/constants/search.js": [],
+    "packages/shared/src/constants/settings.js": [],
+    "packages/shared/src/constants/shortcuts.js": [],
+    "packages/shared/src/constants/ui.js": [],
+    "packages/shared/src/constants/voice.js": [],
+    "packages/shared/src/data/inspirationPrompts.js": [],
+    "packages/shared/src/data/languages.js": [],
+    "packages/shared/src/index.js": [],
+    "packages/shared/src/types/chat.js": [],
+    "packages/shared/src/types/database.js": [],
+    "packages/shared/src/types/models.js": [],
+    "packages/shared/src/utils/formatters.js": [
+      "packages/shared/src/constants/files.js"
+    ],
+    "packages/shared/src/utils/providerValidation.js": [],
+    "railway.json": [],
+    "release.yml": [],
+    "render.yaml": [],
+    "scripts/deploy.sh": [],
+    "scripts/reset-admin-password.js": [
+      "server/src/lib/security.js"
+    ],
+    "scripts/reset-db.sh": [],
+    "scripts/size-report.sh": [],
+    "server/.env.example": [],
+    "server/bunfig.toml": [],
+    "server/data/.gitkeep": [],
+    "server/package.json": [],
+    "server/src/app.js": [
+      "server/src/lib/errorHandler.js",
+      "server/src/middleware/securityHeaders.js",
+      "server/src/routes/admin.js",
+      "server/src/routes/auth.js",
+      "server/src/routes/chats.js",
+      "server/src/routes/export.js",
+      "server/src/routes/files.js",
+      "server/src/routes/folders.js",
+      "server/src/routes/images.js",
+      "server/src/routes/import.js",
+      "server/src/routes/memory.js",
+      "server/src/routes/models.js",
+      "server/src/routes/providers.js",
+      "server/src/routes/settings.js",
+      "server/src/routes/version.js"
+    ],
+    "server/src/index.js": [
+      "server/src/app.js",
+      "server/src/lib/modelsdev.js"
+    ],
+    "server/src/init.js": [],
+    "server/src/jobly/ats.js": [],
+    "server/src/jobly/db.js": [],
+    "server/src/jobly/routes.js": [
+      "server/src/jobly/ats.js",
+      "server/src/jobly/db.js",
+      "server/src/middleware/auth.js"
+    ],
+    "server/src/lib/chatgptImporter.js": [],
+    "server/src/lib/claudeImporter.js": [],
+    "server/src/lib/completion.js": [
+      "server/src/lib/fileUtils.js",
+      "server/src/lib/officeExtraction.js"
+    ],
+    "server/src/lib/concurrency.js": [],
+    "server/src/lib/constants.js": [],
+    "server/src/lib/db.js": [
+      "server/src/lib/db/audit.js",
+      "server/src/lib/db/chats.js",
+      "server/src/lib/db/files.js",
+      "server/src/lib/db/folders.js",
+      "server/src/lib/db/invites.js",
+      "server/src/lib/db/memory.js",
+      "server/src/lib/db/migrations/index.js",
+      "server/src/lib/db/models.js",
+      "server/src/lib/db/providers.js",
+      "server/src/lib/db/settings.js",
+      "server/src/lib/db/users.js",
+      "server/src/lib/encryption.js"
+    ],
+    "server/src/lib/db/audit.js": [],
+    "server/src/lib/db/chats.js": [],
+    "server/src/lib/db/files.js": [],
+    "server/src/lib/db/folders.js": [],
+    "server/src/lib/db/invites.js": [],
+    "server/src/lib/db/memory.js": [],
+    "server/src/lib/db/migrations/001_initial_schema.js": [],
+    "server/src/lib/db/migrations/002_add_existing_columns.js": [],
+    "server/src/lib/db/migrations/003_message_files_junction.js": [],
+    "server/src/lib/db/migrations/004_backfill_message_files_id.js": [],
+    "server/src/lib/db/migrations/005_message_files_composite_pk.js": [],
+    "server/src/lib/db/migrations/006_invites.js": [],
+    "server/src/lib/db/migrations/007_add_last_active.js": [],
+    "server/src/lib/db/migrations/008_add_file_favorites.js": [],
+    "server/src/lib/db/migrations/009_add_model_image_to_image.js": [],
+    "server/src/lib/db/migrations/index.js": [
+      "server/src/lib/db/migrations/001_initial_schema.js",
+      "server/src/lib/db/migrations/002_add_existing_columns.js",
+      "server/src/lib/db/migrations/003_message_files_junction.js",
+      "server/src/lib/db/migrations/004_backfill_message_files_id.js",
+      "server/src/lib/db/migrations/005_message_files_composite_pk.js",
+      "server/src/lib/db/migrations/006_invites.js",
+      "server/src/lib/db/migrations/007_add_last_active.js",
+      "server/src/lib/db/migrations/008_add_file_favorites.js",
+      "server/src/lib/db/migrations/009_add_model_image_to_image.js"
+    ],
+    "server/src/lib/db/models.js": [],
+    "server/src/lib/db/providers.js": [],
+    "server/src/lib/db/settings.js": [],
+    "server/src/lib/db/users.js": [],
+    "server/src/lib/encryption.js": [],
+    "server/src/lib/errorHandler.js": [],
+    "server/src/lib/export.js": [
+      "server/src/lib/db.js"
+    ],
+    "server/src/lib/fileUtils.js": [
+      "server/src/lib/imageValidation.js",
+      "server/src/lib/providerFactory.js"
+    ],
+    "server/src/lib/httpStatus.js": [],
+    "server/src/lib/imageGeneration.js": [],
+    "server/src/lib/imageProviderFactory.js": [
+      "server/src/lib/imageGeneration.js"
+    ],
+    "server/src/lib/imageValidation.js": [],
+    "server/src/lib/memory.js": [
+      "server/src/lib/providerFactory.js"
+    ],
+    "server/src/lib/modelsdev.js": [],
+    "server/src/lib/officeExtraction.js": [],
+    "server/src/lib/promptEngineering.js": [],
+    "server/src/lib/providerErrors.js": [],
+    "server/src/lib/providerFactory.js": [],
+    "server/src/lib/requestUtils.js": [
+      "server/src/lib/constants.js"
+    ],
+    "server/src/lib/search/fetchUrl.js": [
+      "server/src/lib/ssrf.js"
+    ],
+    "server/src/lib/search/index.js": [
+      "server/src/lib/search/providers/brave.js"
+    ],
+    "server/src/lib/search/providers/brave.js": [],
+    "server/src/lib/security.js": [],
+    "server/src/lib/ssrf.js": [],
+    "server/src/lib/tools/fetchUrl.js": [
+      "server/src/lib/search/fetchUrl.js"
+    ],
+    "server/src/lib/tools/webSearch.js": [
+      "server/src/lib/search/index.js"
+    ],
+    "server/src/middleware/auth.js": [
+      "server/src/lib/db.js"
+    ],
+    "server/src/middleware/rateLimiter.js": [],
+    "server/src/middleware/securityHeaders.js": [],
+    "server/src/routes/admin.js": [
+      "server/src/lib/constants.js",
+      "server/src/lib/db.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/lib/requestUtils.js",
+      "server/src/lib/security.js",
+      "server/src/middleware/auth.js"
+    ],
+    "server/src/routes/auth.js": [
+      "server/src/lib/constants.js",
+      "server/src/lib/db.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/lib/requestUtils.js",
+      "server/src/lib/security.js",
+      "server/src/middleware/auth.js"
+    ],
+    "server/src/routes/chats.js": [
+      "server/src/lib/completion.js",
+      "server/src/lib/constants.js",
+      "server/src/lib/db.js",
+      "server/src/lib/encryption.js",
+      "server/src/lib/export.js",
+      "server/src/lib/fileUtils.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/lib/memory.js",
+      "server/src/lib/providerErrors.js",
+      "server/src/lib/providerFactory.js",
+      "server/src/lib/tools/fetchUrl.js",
+      "server/src/lib/tools/webSearch.js",
+      "server/src/middleware/auth.js",
+      "server/src/middleware/rateLimiter.js"
+    ],
+    "server/src/routes/export.js": [
+      "server/src/lib/export.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/middleware/auth.js"
+    ],
+    "server/src/routes/files.js": [
+      "server/src/lib/constants.js",
+      "server/src/lib/db.js",
+      "server/src/lib/fileUtils.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/lib/imageValidation.js",
+      "server/src/middleware/auth.js",
+      "server/src/middleware/rateLimiter.js"
+    ],
+    "server/src/routes/folders.js": [
+      "server/src/lib/db.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/middleware/auth.js"
+    ],
+    "server/src/routes/images.js": [
+      "server/src/lib/concurrency.js",
+      "server/src/lib/constants.js",
+      "server/src/lib/db.js",
+      "server/src/lib/encryption.js",
+      "server/src/lib/fileUtils.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/lib/imageProviderFactory.js",
+      "server/src/lib/promptEngineering.js",
+      "server/src/lib/providerFactory.js",
+      "server/src/middleware/auth.js",
+      "server/src/middleware/rateLimiter.js"
+    ],
+    "server/src/routes/import.js": [
+      "server/src/lib/chatgptImporter.js",
+      "server/src/lib/claudeImporter.js",
+      "server/src/lib/db.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/middleware/auth.js"
+    ],
+    "server/src/routes/memory.js": [
+      "server/src/lib/db.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/middleware/auth.js"
+    ],
+    "server/src/routes/models.js": [
+      "server/src/lib/constants.js",
+      "server/src/lib/db.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/lib/ssrf.js",
+      "server/src/middleware/auth.js",
+      "server/src/middleware/rateLimiter.js"
+    ],
+    "server/src/routes/providers.js": [
+      "server/src/lib/db.js",
+      "server/src/lib/encryption.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/lib/imageGeneration.js",
+      "server/src/lib/modelsdev.js",
+      "server/src/lib/providerErrors.js",
+      "server/src/lib/requestUtils.js",
+      "server/src/lib/ssrf.js",
+      "server/src/middleware/auth.js"
+    ],
+    "server/src/routes/settings.js": [
+      "server/src/lib/db.js",
+      "server/src/lib/httpStatus.js",
+      "server/src/middleware/auth.js"
+    ],
+    "server/src/routes/version.js": []
+  }
+}

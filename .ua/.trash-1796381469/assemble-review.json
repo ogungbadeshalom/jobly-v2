@@ -1,0 +1,42 @@
+{
+  "issues": [],
+  "warnings": [
+    "Test files (server/src/test/, *.test.*) excluded from analysis via .understandignore \u2014 no tested_by edges; coverage not represented.",
+    "Repo process docs (.claude/, .scaffold/, .github/ except release.yml), 16 theme JSONs and binary fixtures excluded to scope analysis to core source.",
+    "Code lessons phase skipped by request; dashboard auto-launch skipped.",
+    "Merge importMap recovery skipped: scan-result.json lacks an importMap field; all 180 import edges were emitted deterministically from a separate extract-import-map.mjs run."
+  ],
+  "notes": [
+    "27 orphan nodes (expected for .gitkeep placeholders): ['config:frontend/jsconfig.json', 'file:frontend/src/styles/custom.css', 'file:frontend/src/styles/tailwind.css', 'file:scripts/reset-db.sh', 'file:scripts/size-report.sh']",
+    "files without a file-level node: 0 []"
+  ],
+  "stats": {
+    "totalNodes": 630,
+    "totalEdges": 858,
+    "nodeTypes": {
+      "config": 15,
+      "service": 3,
+      "document": 5,
+      "pipeline": 1,
+      "file": 221,
+      "function": 365,
+      "table": 18,
+      "class": 2
+    },
+    "edgeTypes": {
+      "depends_on": 9,
+      "deploys": 5,
+      "related": 3,
+      "configures": 8,
+      "documents": 10,
+      "triggers": 1,
+      "contains": 385,
+      "routes": 1,
+      "imports": 180,
+      "exports": 229,
+      "writes_to": 16,
+      "migrates": 7,
+      "calls": 4
+    }
+  }
+}

@@ -1,0 +1,2556 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 245,
+  "totalBatches": 15,
+  "exportsByPath": {
+    ".prettierignore": [],
+    "Caddyfile": [],
+    "frontend/public/sounds/.gitkeep": [],
+    "frontend/src/App.jsx": [
+      "queryClient"
+    ],
+    "frontend/src/components/admin/AddProviderModal.jsx": [],
+    "frontend/src/components/admin/ConnectionsTab.jsx": [],
+    "frontend/src/components/admin/CreateUserModal.jsx": [],
+    "frontend/src/components/admin/CustomizeTab.jsx": [],
+    "frontend/src/components/admin/DeleteUserModal.jsx": [],
+    "frontend/src/components/admin/EditProviderModal.jsx": [],
+    "frontend/src/components/admin/EditUserRoleModal.jsx": [],
+    "frontend/src/components/admin/InvitesPanel.jsx": [],
+    "frontend/src/components/admin/MemoryAdminSection.jsx": [],
+    "frontend/src/components/admin/ModelsTab.jsx": [],
+    "frontend/src/components/admin/PullModelModal.jsx": [],
+    "frontend/src/components/admin/ResetPasswordModal.jsx": [],
+    "frontend/src/components/admin/UsersTab.jsx": [],
+    "frontend/src/components/admin/WebSearchSection.jsx": [],
+    "frontend/src/components/auth/AuthPage.jsx": [],
+    "frontend/src/components/chat/ChatInterface.jsx": [],
+    "frontend/src/components/chat/ChatMemoryButton.jsx": [],
+    "frontend/src/components/chat/FilePreviewList.jsx": [
+      "FilePreviewList"
+    ],
+    "frontend/src/components/chat/InputArea.jsx": [],
+    "frontend/src/components/chat/MessageAttachment.jsx": [
+      "MessageAttachment"
+    ],
+    "frontend/src/components/chat/MessageItem.jsx": [],
+    "frontend/src/components/chat/MessageList.jsx": [],
+    "frontend/src/components/chat/ModelAvatar.jsx": [],
+    "frontend/src/components/chat/ModelSelector.jsx": [],
+    "frontend/src/components/chat/SearchStatus.jsx": [
+      "SearchStatus"
+    ],
+    "frontend/src/components/chat/SourceCitations.jsx": [
+      "TOOL_ERROR_MESSAGES",
+      "extractSources",
+      "SourceCitations"
+    ],
+    "frontend/src/components/chat/VoiceSettings.jsx": [],
+    "frontend/src/components/chat/VoiceStatusIndicator.jsx": [],
+    "frontend/src/components/gallery/GalleryView.jsx": [],
+    "frontend/src/components/imagegen/InspirationPanel.jsx": [
+      "InspirationPanel"
+    ],
+    "frontend/src/components/imagegen/PromptToolsModal.jsx": [
+      "PromptToolsModal"
+    ],
+    "frontend/src/components/layout/ChatContextMenu.jsx": [],
+    "frontend/src/components/layout/IndexRouteGuard.jsx": [
+      "IndexRouteGuard"
+    ],
+    "frontend/src/components/layout/MainLayout.jsx": [],
+    "frontend/src/components/layout/MoveToFolderModal.jsx": [],
+    "frontend/src/components/layout/Sidebar.jsx": [],
+    "frontend/src/components/layout/SidebarToolbar.jsx": [],
+    "frontend/src/components/layout/UpdateBanner.jsx": [],
+    "frontend/src/components/markdown/MarkdownRenderer.jsx": [
+      "MarkdownContent"
+    ],
+    "frontend/src/components/settings/FontSelector.jsx": [
+      "FontSelector"
+    ],
+    "frontend/src/components/settings/MemorySection.jsx": [],
+    "frontend/src/components/settings/ThemeSelector.jsx": [
+      "ThemeSelector"
+    ],
+    "frontend/src/components/ui/Avatar.jsx": [
+      "Avatar"
+    ],
+    "frontend/src/components/ui/Chip.jsx": [
+      "Chip"
+    ],
+    "frontend/src/components/ui/ErrorBanner.jsx": [],
+    "frontend/src/components/ui/Modal.jsx": [],
+    "frontend/src/components/ui/ProviderBadge.jsx": [],
+    "frontend/src/components/ui/ProviderLogo.jsx": [],
+    "frontend/src/components/ui/Radio.jsx": [
+      "Radio"
+    ],
+    "frontend/src/components/ui/Switch.jsx": [
+      "Switch"
+    ],
+    "frontend/src/components/ui/ThemeToggle.jsx": [
+      "ThemeToggle"
+    ],
+    "frontend/src/components/ui/ToolbarGroup.jsx": [
+      "ToolbarGroup",
+      "ToolbarButton"
+    ],
+    "frontend/src/components/ui/UserMenu.jsx": [
+      "UserMenu"
+    ],
+    "frontend/src/components/ui/button.jsx": [
+      "Button",
+      "TouchTarget"
+    ],
+    "frontend/src/components/ui/dropdown.jsx": [
+      "Dropdown",
+      "DropdownButton",
+      "DropdownMenu",
+      "DropdownItem"
+    ],
+    "frontend/src/components/ui/link.jsx": [
+      "Link"
+    ],
+    "frontend/src/components/ui/text.jsx": [
+      "Text",
+      "TextLink",
+      "Strong",
+      "Code"
+    ],
+    "frontend/src/components/ui/textarea.jsx": [
+      "Textarea"
+    ],
+    "frontend/src/constants/voiceStateConfig.js": [
+      "VOICE_STATE_CONFIG"
+    ],
+    "frontend/src/hooks/queryKeys.js": [
+      "chatKeys",
+      "folderKeys",
+      "galleryKeys",
+      "memoryKeys"
+    ],
+    "frontend/src/hooks/useChat.js": [
+      "useChat"
+    ],
+    "frontend/src/hooks/useChatActions.js": [
+      "useChatActions"
+    ],
+    "frontend/src/hooks/useChatNavigation.js": [
+      "useChatNavigation"
+    ],
+    "frontend/src/hooks/useChatPersistence.js": [
+      "useChatPersistence"
+    ],
+    "frontend/src/hooks/useChatStream.js": [
+      "useChatStream"
+    ],
+    "frontend/src/hooks/useChatVoice.js": [
+      "useChatVoice"
+    ],
+    "frontend/src/hooks/useChatsQuery.js": [
+      "chatKeys",
+      "useChatsQuery",
+      "useChatQuery",
+      "useMessagesQuery",
+      "useCreateChatMutation",
+      "useUpdateChatMutation",
+      "useDeleteChatMutation",
+      "useCreateMessageMutation",
+      "useDeleteMessageMutation",
+      "usePinChatMutation",
+      "useUnpinChatMutation",
+      "useArchiveChatMutation",
+      "useUnarchiveChatMutation"
+    ],
+    "frontend/src/hooks/useFileDragDrop.js": [
+      "useFileDragDrop"
+    ],
+    "frontend/src/hooks/useFileUploader.js": [
+      "useFileUploader"
+    ],
+    "frontend/src/hooks/useFolders.js": [
+      "folderKeys",
+      "useFolders",
+      "useFolderChats",
+      "useFolder"
+    ],
+    "frontend/src/hooks/useImageGallery.js": [
+      "useImageGallery"
+    ],
+    "frontend/src/hooks/useImageGeneration.js": [
+      "useImageGeneration",
+      "useImageStatus"
+    ],
+    "frontend/src/hooks/useIsMobile.js": [
+      "useIsMobile"
+    ],
+    "frontend/src/hooks/useKeyboardShortcuts.js": [
+      "useKeyboardShortcuts"
+    ],
+    "frontend/src/hooks/useMemoryStatus.js": [
+      "useMemoryStatus",
+      "useUserMemories",
+      "useChatMemoryEnabled"
+    ],
+    "frontend/src/hooks/usePromptTools.js": [
+      "usePromptModel",
+      "useReversePrompt",
+      "useEnhancePrompt"
+    ],
+    "frontend/src/hooks/useReturnToChat.js": [
+      "useReturnToChat"
+    ],
+    "frontend/src/hooks/useSidebarState.js": [
+      "useSidebarState"
+    ],
+    "frontend/src/hooks/useUpdateCheck.js": [
+      "compareSemver",
+      "useUpdateCheck"
+    ],
+    "frontend/src/hooks/useVoice.js": [
+      "useVoice"
+    ],
+    "frontend/src/hooks/voice/useSpeechRecognition.js": [
+      "useSpeechRecognition"
+    ],
+    "frontend/src/hooks/voice/useTextToSpeech.js": [
+      "useTextToSpeech"
+    ],
+    "frontend/src/hooks/voice/useVoiceSelection.js": [
+      "useVoiceSelection"
+    ],
+    "frontend/src/lib/adminClient.js": [
+      "adminClient"
+    ],
+    "frontend/src/lib/adminOnboarding.js": [
+      "hasSeenAdminConnectionsOnboarding",
+      "markAdminConnectionsOnboardingSeen"
+    ],
+    "frontend/src/lib/api.js": [
+      "API_BASE",
+      "apiFetch"
+    ],
+    "frontend/src/lib/authClient.js": [
+      "authClient"
+    ],
+    "frontend/src/lib/chatSort.js": [
+      "sortChatsLikeServer"
+    ],
+    "frontend/src/lib/chatsClient.js": [
+      "chatsClient"
+    ],
+    "frontend/src/lib/download.js": [
+      "downloadUrl"
+    ],
+    "frontend/src/lib/errorHandler.js": [
+      "extractErrorMessage",
+      "showErrorToast"
+    ],
+    "frontend/src/lib/formatters.js": [
+      "formatDate",
+      "formatDateLong",
+      "formatRelativeDate",
+      "formatRelativeTime"
+    ],
+    "frontend/src/lib/messageShape.js": [
+      "toCanonicalMessage"
+    ],
+    "frontend/src/lib/messageUtils.js": [
+      "getMessageTimestamp",
+      "ensureTimestamp",
+      "extractTextContent",
+      "hasTextContent",
+      "deduplicateMessages"
+    ],
+    "frontend/src/lib/providerUtils.js": [
+      "getProviderLogoUrl",
+      "providerBrandColors",
+      "getProviderBranding"
+    ],
+    "frontend/src/lib/providersClient.js": [
+      "providersClient"
+    ],
+    "frontend/src/lib/search.js": [
+      "searchWithHighlights"
+    ],
+    "frontend/src/lib/shiki.js": [
+      "highlightCode"
+    ],
+    "frontend/src/lib/tokenStats.js": [
+      "buildTokenStats",
+      "formatTokenStats"
+    ],
+    "frontend/src/main.jsx": [],
+    "frontend/src/pages/authenticated/Admin.jsx": [],
+    "frontend/src/pages/authenticated/Chat.jsx": [],
+    "frontend/src/pages/authenticated/Folder.jsx": [
+      "Folder"
+    ],
+    "frontend/src/pages/authenticated/Gallery.jsx": [],
+    "frontend/src/pages/authenticated/Import.jsx": [],
+    "frontend/src/pages/authenticated/Settings.jsx": [],
+    "frontend/src/pages/public/Login.jsx": [],
+    "frontend/src/router.jsx": [
+      "router"
+    ],
+    "frontend/src/state/useAppSettings.js": [
+      "useAppSettingsQuery",
+      "useUpdateAppSettingsMutation"
+    ],
+    "frontend/src/state/useAuthState.js": [
+      "useAuthState"
+    ],
+    "frontend/src/state/useThemeStore.js": [
+      "FONT_PRESETS",
+      "FONT_SIZE_PRESETS",
+      "useThemeStore"
+    ],
+    "frontend/src/state/useUiState.js": [
+      "useUiState"
+    ],
+    "frontend/src/utils/importConversation.js": [
+      "validateImportFile",
+      "importConversations"
+    ],
+    "frontend/src/utils/voice/browserSupport.js": [
+      "checkVoiceSupport",
+      "getSpeechRecognition"
+    ],
+    "frontend/src/utils/voice/errorHandler.js": [
+      "ERROR_TYPES",
+      "ERROR_MESSAGES",
+      "shouldReportError",
+      "handleVoiceError"
+    ],
+    "frontend/vite.config.js": [],
+    "frontend/vitest.config.js": [],
+    "packages/shared/src/constants/config.js": [
+      "TIMEOUTS",
+      "CACHE_DURATIONS",
+      "PROVIDER_DEFAULTS",
+      "MESSAGE_CONSTANTS",
+      "COMPLETION_CONSTANTS",
+      "MEMORY_EXTRACTION_MAX_FACTS_PER_TURN",
+      "WEB_SEARCH_CONSTANTS",
+      "SEARCH_ERROR_CODES",
+      "MODEL_FEATURES"
+    ],
+    "packages/shared/src/constants/database.js": [
+      "DB_CONSTANTS"
+    ],
+    "packages/shared/src/constants/export.js": [
+      "EXPORT_CONSTANTS"
+    ],
+    "packages/shared/src/constants/files.js": [
+      "FILE_CATEGORIES",
+      "FILE_STRATEGIES",
+      "FILE_DOWNLOAD_POLICIES",
+      "FILE_CATEGORY_DEFINITIONS",
+      "UNSAFE_INLINE_EXTENSIONS",
+      "UNSAFE_INLINE_MIME_TYPES",
+      "FILE_CONSTANTS",
+      "ATTACHMENT_INPUT_ACCEPT",
+      "ATTACHMENT_TITLE_TEXT",
+      "getMimeFromExtension"
+    ],
+    "packages/shared/src/constants/folders.js": [
+      "FOLDER_CONSTANTS",
+      "FOLDER_COLORS",
+      "FOLDER_VALIDATION"
+    ],
+    "packages/shared/src/constants/imageGeneration.js": [
+      "IMAGE_GENERATION",
+      "ASPECT_RATIO_SIZES",
+      "openAiSizeTable",
+      "supportedAspectRatios",
+      "IMAGE_TO_IMAGE_DEFAULTS",
+      "supportsImageToImage",
+      "IMAGE_MODELS",
+      "REVERSE_PROMPT_LENGTHS"
+    ],
+    "packages/shared/src/constants/import.js": [
+      "IMPORT_CONSTANTS",
+      "IMPORT_VALID_ROLES",
+      "IMPORT_DEFAULT_ROLE",
+      "MS_PER_SECOND",
+      "unixToMs"
+    ],
+    "packages/shared/src/constants/prompts.js": [
+      "systemPrompts",
+      "getSystemPrompt"
+    ],
+    "packages/shared/src/constants/providers.js": [
+      "PROVIDERS",
+      "getAvailableProviders",
+      "getProvider",
+      "getOfficialProviders",
+      "getOpenAICompatibleProviders"
+    ],
+    "packages/shared/src/constants/search.js": [
+      "SEARCH_PROVIDER"
+    ],
+    "packages/shared/src/constants/settings.js": [
+      "LOGO_ICON_NAMES",
+      "DEFAULT_APP_SETTINGS",
+      "normalizeAppSettings"
+    ],
+    "packages/shared/src/constants/shortcuts.js": [
+      "KEYBOARD_SHORTCUTS",
+      "getShortcut"
+    ],
+    "packages/shared/src/constants/ui.js": [
+      "UI_CONSTANTS",
+      "ICON_SIZE"
+    ],
+    "packages/shared/src/constants/voice.js": [
+      "VOICE_CONSTANTS",
+      "CHAT_STATES"
+    ],
+    "packages/shared/src/data/inspirationPrompts.js": [
+      "INSPIRATION_PROMPTS"
+    ],
+    "packages/shared/src/data/languages.js": [
+      "LANGUAGE_NAMES",
+      "getLanguageName"
+    ],
+    "packages/shared/src/index.js": [],
+    "packages/shared/src/types/chat.js": [],
+    "packages/shared/src/types/database.js": [],
+    "packages/shared/src/types/models.js": [],
+    "packages/shared/src/utils/formatters.js": [
+      "formatFileSize",
+      "formatPrice",
+      "formatContextWindow"
+    ],
+    "packages/shared/src/utils/providerValidation.js": [
+      "PROVIDER_LISTS",
+      "categorizeProvider",
+      "isOpenAICompatible",
+      "shouldUseChatMethod",
+      "getProviderType",
+      "isLocalProvider",
+      "requiresApiKey",
+      "requiresBaseUrl",
+      "getProviderBaseUrl"
+    ],
+    "scripts/reset-admin-password.js": [],
+    "server/data/.gitkeep": [],
+    "server/src/app.js": [
+      "createApp"
+    ],
+    "server/src/index.js": [],
+    "server/src/init.js": [],
+    "server/src/jobly/ats.js": [
+      "ATS_COMPANIES",
+      "queryTokens",
+      "pullFromAts"
+    ],
+    "server/src/jobly/db.js": [
+      "JoblyDb"
+    ],
+    "server/src/jobly/routes.js": [
+      "createJoblyRouter"
+    ],
+    "server/src/lib/chatgptImporter.js": [
+      "parseChatGPTExport",
+      "validateChatGPTExport",
+      "getImportStats"
+    ],
+    "server/src/lib/claudeImporter.js": [
+      "isClaudeExport",
+      "validateClaudeExport",
+      "parseClaudeExport"
+    ],
+    "server/src/lib/completion.js": [
+      "mapAttachmentError",
+      "AttachmentDenialError",
+      "applyCacheControl",
+      "createMultimodalContent",
+      "convertToModelMessages"
+    ],
+    "server/src/lib/concurrency.js": [
+      "runWithConcurrency"
+    ],
+    "server/src/lib/constants.js": [
+      "RATE_LIMIT",
+      "ENDPOINT_RATE_LIMITS",
+      "AUTH"
+    ],
+    "server/src/lib/db.js": [
+      "dbUtils",
+      "sessionCleanupHandle",
+      "stopDbTimers"
+    ],
+    "server/src/lib/db/audit.js": [
+      "createAuditUtils"
+    ],
+    "server/src/lib/db/chats.js": [
+      "createChatUtils"
+    ],
+    "server/src/lib/db/files.js": [
+      "createFileUtils"
+    ],
+    "server/src/lib/db/folders.js": [
+      "createFolderUtils"
+    ],
+    "server/src/lib/db/invites.js": [
+      "createInviteUtils"
+    ],
+    "server/src/lib/db/memory.js": [
+      "createMemoryUtils"
+    ],
+    "server/src/lib/db/migrations/001_initial_schema.js": [
+      "migration"
+    ],
+    "server/src/lib/db/migrations/002_add_existing_columns.js": [
+      "migration"
+    ],
+    "server/src/lib/db/migrations/003_message_files_junction.js": [
+      "migration"
+    ],
+    "server/src/lib/db/migrations/004_backfill_message_files_id.js": [
+      "migration"
+    ],
+    "server/src/lib/db/migrations/005_message_files_composite_pk.js": [
+      "migration"
+    ],
+    "server/src/lib/db/migrations/006_invites.js": [
+      "migration"
+    ],
+    "server/src/lib/db/migrations/007_add_last_active.js": [
+      "backfillLastActive",
+      "migration"
+    ],
+    "server/src/lib/db/migrations/008_add_file_favorites.js": [
+      "migration"
+    ],
+    "server/src/lib/db/migrations/009_add_model_image_to_image.js": [
+      "migration"
+    ],
+    "server/src/lib/db/migrations/index.js": [
+      "migrations"
+    ],
+    "server/src/lib/db/models.js": [
+      "createModelUtils"
+    ],
+    "server/src/lib/db/providers.js": [
+      "createProviderUtils"
+    ],
+    "server/src/lib/db/settings.js": [
+      "createSettingUtils"
+    ],
+    "server/src/lib/db/users.js": [
+      "createUserUtils"
+    ],
+    "server/src/lib/encryption.js": [
+      "encryptApiKey",
+      "decryptApiKey",
+      "maskApiKey",
+      "generateEncryptionKey"
+    ],
+    "server/src/lib/errorHandler.js": [
+      "handleRouteError",
+      "installRouteErrorHandler"
+    ],
+    "server/src/lib/export.js": [
+      "exportChat",
+      "exportAllChats",
+      "chatToMarkdown",
+      "exportFilename",
+      "contentDisposition",
+      "allExportFilename"
+    ],
+    "server/src/lib/fileUtils.js": [
+      "MAX_INLINE_TEXT_ATTACHMENT_CHARS",
+      "FILE_CONFIG",
+      "ensureUploadDirectory",
+      "sanitizeFilename",
+      "createStoredFilename",
+      "validateFileSize",
+      "calculateFileHash",
+      "deleteFileFromDisk",
+      "getFileExtension",
+      "validateFileAccess",
+      "normalizeMimeType",
+      "isGenericMimeType",
+      "classifyAttachment",
+      "validateFile",
+      "getAttachmentCategory",
+      "getAttachmentDownloadPolicy",
+      "getAttachmentMediaType",
+      "preflightAttachments",
+      "formatInlineAttachmentText"
+    ],
+    "server/src/lib/httpStatus.js": [
+      "HTTP_STATUS"
+    ],
+    "server/src/lib/imageGeneration.js": [
+      "createReplicateClient",
+      "fetchReplicateImageModels",
+      "generateImage",
+      "downloadImage"
+    ],
+    "server/src/lib/imageProviderFactory.js": [
+      "generateImageForProvider"
+    ],
+    "server/src/lib/imageValidation.js": [
+      "MAX_IMAGE_DIMENSION_PX",
+      "getImageDimensions",
+      "validateImageDimensionValues",
+      "validateImageDimensions"
+    ],
+    "server/src/lib/memory.js": [
+      "MEMORY_EXTRACTION_PROMPT",
+      "MEMORY_CONTEXT_TEMPLATE",
+      "formatMemoryContext",
+      "isMemoryEnabledForRequest",
+      "createMemoryMiddleware",
+      "wrapModelWithMemory",
+      "extractMemories",
+      "getExtractionModel"
+    ],
+    "server/src/lib/modelsdev.js": [
+      "fetchModelsDevDatabase",
+      "getCachedDatabase",
+      "getProviderInfo",
+      "getAvailableProviders",
+      "getModelsForProvider",
+      "initializeModelsDevCache"
+    ],
+    "server/src/lib/officeExtraction.js": [
+      "decodeXmlEntities",
+      "extractOfficeText"
+    ],
+    "server/src/lib/promptEngineering.js": [
+      "buildReversePromptSystemPrompt",
+      "ENHANCE_PROMPT_SYSTEM_PROMPT"
+    ],
+    "server/src/lib/providerErrors.js": [
+      "humanizeProviderError",
+      "isLikelyValidApiKey"
+    ],
+    "server/src/lib/providerFactory.js": [
+      "providerSupportsNativePdf",
+      "providerSupportsImages",
+      "createProviderInstance",
+      "getModelInstance"
+    ],
+    "server/src/lib/requestUtils.js": [
+      "getClientIP"
+    ],
+    "server/src/lib/search/fetchUrl.js": [
+      "fetchAndExtract"
+    ],
+    "server/src/lib/search/index.js": [
+      "searchWeb"
+    ],
+    "server/src/lib/search/providers/brave.js": [
+      "searchBrave"
+    ],
+    "server/src/lib/security.js": [
+      "hashPassword",
+      "verifyPassword"
+    ],
+    "server/src/lib/ssrf.js": [
+      "isPrivateAddress",
+      "validateProviderBaseUrl",
+      "validatePublicFetchUrl"
+    ],
+    "server/src/lib/tools/fetchUrl.js": [
+      "createFetchUrlTool"
+    ],
+    "server/src/lib/tools/webSearch.js": [
+      "createWebSearchTool"
+    ],
+    "server/src/middleware/auth.js": [
+      "ensureSession",
+      "requireRole",
+      "optionalAuth"
+    ],
+    "server/src/middleware/rateLimiter.js": [
+      "createRateLimiter"
+    ],
+    "server/src/middleware/securityHeaders.js": [
+      "securityHeaders"
+    ],
+    "server/src/routes/admin.js": [
+      "adminRouter"
+    ],
+    "server/src/routes/auth.js": [
+      "authRouter",
+      "_resetRateLimits"
+    ],
+    "server/src/routes/chats.js": [
+      "chatsRouter"
+    ],
+    "server/src/routes/export.js": [
+      "exportRouter"
+    ],
+    "server/src/routes/files.js": [
+      "filesRouter"
+    ],
+    "server/src/routes/folders.js": [
+      "foldersRouter"
+    ],
+    "server/src/routes/images.js": [
+      "imagesRouter"
+    ],
+    "server/src/routes/import.js": [
+      "importRouter"
+    ],
+    "server/src/routes/memory.js": [
+      "memoryRouter"
+    ],
+    "server/src/routes/models.js": [
+      "modelsRouter"
+    ],
+    "server/src/routes/providers.js": [
+      "providersRouter"
+    ],
+    "server/src/routes/settings.js": [
+      "settingsRouter"
+    ],
+    "server/src/routes/version.js": [
+      "versionRouter"
+    ]
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": ".dockerignore",
+          "language": "unknown",
+          "sizeLines": 47,
+          "fileCategory": "infra"
+        },
+        {
+          "path": "Dockerfile",
+          "language": "dockerfile",
+          "sizeLines": 57,
+          "fileCategory": "infra"
+        },
+        {
+          "path": "docker-compose.caddy.yml",
+          "language": "yaml",
+          "sizeLines": 29,
+          "fileCategory": "infra"
+        },
+        {
+          "path": "docker-compose.yml",
+          "language": "yaml",
+          "sizeLines": 44,
+          "fileCategory": "infra"
+        }
+      ],
+      "batchImportData": {
+        ".dockerignore": [],
+        "Dockerfile": [],
+        "docker-compose.caddy.yml": [],
+        "docker-compose.yml": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": ".gitleaks.toml",
+          "language": "toml",
+          "sizeLines": 16,
+          "fileCategory": "config"
+        },
+        {
+          "path": ".oxlintrc.json",
+          "language": "json",
+          "sizeLines": 29,
+          "fileCategory": "config"
+        },
+        {
+          "path": "AGENTS.md",
+          "language": "markdown",
+          "sizeLines": 1,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "CLAUDE.md",
+          "language": "markdown",
+          "sizeLines": 85,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "language": "markdown",
+          "sizeLines": 336,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 347,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "bunfig.toml",
+          "language": "toml",
+          "sizeLines": 2,
+          "fileCategory": "config"
+        },
+        {
+          "path": "fly.toml",
+          "language": "toml",
+          "sizeLines": 38,
+          "fileCategory": "config"
+        },
+        {
+          "path": "oneclick-deploy-notes.md",
+          "language": "markdown",
+          "sizeLines": 86,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "package.json",
+          "language": "json",
+          "sizeLines": 44,
+          "fileCategory": "config"
+        },
+        {
+          "path": "railway.json",
+          "language": "json",
+          "sizeLines": 11,
+          "fileCategory": "config"
+        },
+        {
+          "path": "release.yml",
+          "language": "yaml",
+          "sizeLines": 21,
+          "fileCategory": "config"
+        },
+        {
+          "path": "render.yaml",
+          "language": "yaml",
+          "sizeLines": 24,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        ".gitleaks.toml": [],
+        ".oxlintrc.json": [],
+        "AGENTS.md": [],
+        "CLAUDE.md": [],
+        "CONTRIBUTING.md": [],
+        "README.md": [],
+        "bunfig.toml": [],
+        "fly.toml": [],
+        "oneclick-deploy-notes.md": [],
+        "package.json": [],
+        "railway.json": [],
+        "release.yml": [],
+        "render.yaml": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": "frontend/index.html",
+          "language": "html",
+          "sizeLines": 67,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "frontend/jsconfig.json",
+          "language": "json",
+          "sizeLines": 18,
+          "fileCategory": "config"
+        },
+        {
+          "path": "frontend/package.json",
+          "language": "json",
+          "sizeLines": 48,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "frontend/index.html": [],
+        "frontend/jsconfig.json": [],
+        "frontend/package.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 4,
+      "files": [
+        {
+          "path": "frontend/src/styles/custom.css",
+          "language": "css",
+          "sizeLines": 166,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "frontend/src/styles/index.css",
+          "language": "css",
+          "sizeLines": 2,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "frontend/src/styles/tailwind.css",
+          "language": "css",
+          "sizeLines": 162,
+          "fileCategory": "markup"
+        }
+      ],
+      "batchImportData": {
+        "frontend/src/styles/custom.css": [],
+        "frontend/src/styles/index.css": [],
+        "frontend/src/styles/tailwind.css": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 5,
+      "files": [
+        {
+          "path": "scripts/deploy.sh",
+          "language": "shell",
+          "sizeLines": 53,
+          "fileCategory": "script"
+        },
+        {
+          "path": "scripts/reset-db.sh",
+          "language": "shell",
+          "sizeLines": 13,
+          "fileCategory": "script"
+        },
+        {
+          "path": "scripts/size-report.sh",
+          "language": "shell",
+          "sizeLines": 118,
+          "fileCategory": "script"
+        }
+      ],
+      "batchImportData": {
+        "scripts/deploy.sh": [],
+        "scripts/reset-db.sh": [],
+        "scripts/size-report.sh": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 6,
+      "files": [
+        {
+          "path": "server/.env.example",
+          "language": "config",
+          "sizeLines": 16,
+          "fileCategory": "config"
+        },
+        {
+          "path": "server/bunfig.toml",
+          "language": "toml",
+          "sizeLines": 2,
+          "fileCategory": "config"
+        },
+        {
+          "path": "server/package.json",
+          "language": "json",
+          "sizeLines": 43,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "server/.env.example": [],
+        "server/bunfig.toml": [],
+        "server/package.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 7,
+      "files": [
+        {
+          "path": ".prettierignore",
+          "language": "unknown",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "Caddyfile",
+          "language": "unknown",
+          "sizeLines": 50,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/public/sounds/.gitkeep",
+          "language": "unknown",
+          "sizeLines": 1,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/App.jsx",
+          "language": "javascript",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/AddProviderModal.jsx",
+          "language": "javascript",
+          "sizeLines": 407,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/ConnectionsTab.jsx",
+          "language": "javascript",
+          "sizeLines": 249,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/CreateUserModal.jsx",
+          "language": "javascript",
+          "sizeLines": 114,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/CustomizeTab.jsx",
+          "language": "javascript",
+          "sizeLines": 164,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/DeleteUserModal.jsx",
+          "language": "javascript",
+          "sizeLines": 67,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/EditProviderModal.jsx",
+          "language": "javascript",
+          "sizeLines": 98,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/EditUserRoleModal.jsx",
+          "language": "javascript",
+          "sizeLines": 69,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/InvitesPanel.jsx",
+          "language": "javascript",
+          "sizeLines": 104,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/MemoryAdminSection.jsx",
+          "language": "javascript",
+          "sizeLines": 80,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/ModelsTab.jsx",
+          "language": "javascript",
+          "sizeLines": 511,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/PullModelModal.jsx",
+          "language": "javascript",
+          "sizeLines": 256,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/ResetPasswordModal.jsx",
+          "language": "javascript",
+          "sizeLines": 103,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/UsersTab.jsx",
+          "language": "javascript",
+          "sizeLines": 257,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/admin/WebSearchSection.jsx",
+          "language": "javascript",
+          "sizeLines": 91,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/auth/AuthPage.jsx",
+          "language": "javascript",
+          "sizeLines": 179,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/ChatInterface.jsx",
+          "language": "javascript",
+          "sizeLines": 294,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/ChatMemoryButton.jsx",
+          "language": "javascript",
+          "sizeLines": 70,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/FilePreviewList.jsx",
+          "language": "javascript",
+          "sizeLines": 39,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/InputArea.jsx",
+          "language": "javascript",
+          "sizeLines": 472,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/MessageAttachment.jsx",
+          "language": "javascript",
+          "sizeLines": 104,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/MessageItem.jsx",
+          "language": "javascript",
+          "sizeLines": 174,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".prettierignore": [],
+        "Caddyfile": [],
+        "frontend/public/sounds/.gitkeep": [],
+        "frontend/src/App.jsx": [],
+        "frontend/src/components/admin/AddProviderModal.jsx": [],
+        "frontend/src/components/admin/ConnectionsTab.jsx": [],
+        "frontend/src/components/admin/CreateUserModal.jsx": [],
+        "frontend/src/components/admin/CustomizeTab.jsx": [],
+        "frontend/src/components/admin/DeleteUserModal.jsx": [],
+        "frontend/src/components/admin/EditProviderModal.jsx": [],
+        "frontend/src/components/admin/EditUserRoleModal.jsx": [],
+        "frontend/src/components/admin/InvitesPanel.jsx": [],
+        "frontend/src/components/admin/MemoryAdminSection.jsx": [],
+        "frontend/src/components/admin/ModelsTab.jsx": [],
+        "frontend/src/components/admin/PullModelModal.jsx": [],
+        "frontend/src/components/admin/ResetPasswordModal.jsx": [],
+        "frontend/src/components/admin/UsersTab.jsx": [],
+        "frontend/src/components/admin/WebSearchSection.jsx": [],
+        "frontend/src/components/auth/AuthPage.jsx": [],
+        "frontend/src/components/chat/ChatInterface.jsx": [],
+        "frontend/src/components/chat/ChatMemoryButton.jsx": [],
+        "frontend/src/components/chat/FilePreviewList.jsx": [],
+        "frontend/src/components/chat/InputArea.jsx": [],
+        "frontend/src/components/chat/MessageAttachment.jsx": [],
+        "frontend/src/components/chat/MessageItem.jsx": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 8,
+      "files": [
+        {
+          "path": "frontend/src/components/chat/MessageList.jsx",
+          "language": "javascript",
+          "sizeLines": 103,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/ModelAvatar.jsx",
+          "language": "javascript",
+          "sizeLines": 88,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/ModelSelector.jsx",
+          "language": "javascript",
+          "sizeLines": 128,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/SearchStatus.jsx",
+          "language": "javascript",
+          "sizeLines": 55,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/SourceCitations.jsx",
+          "language": "javascript",
+          "sizeLines": 96,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/VoiceSettings.jsx",
+          "language": "javascript",
+          "sizeLines": 67,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/chat/VoiceStatusIndicator.jsx",
+          "language": "javascript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/gallery/GalleryView.jsx",
+          "language": "javascript",
+          "sizeLines": 261,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/imagegen/InspirationPanel.jsx",
+          "language": "javascript",
+          "sizeLines": 129,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/imagegen/PromptToolsModal.jsx",
+          "language": "javascript",
+          "sizeLines": 87,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/layout/ChatContextMenu.jsx",
+          "language": "javascript",
+          "sizeLines": 179,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/layout/IndexRouteGuard.jsx",
+          "language": "javascript",
+          "sizeLines": 61,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/layout/MainLayout.jsx",
+          "language": "javascript",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/layout/MoveToFolderModal.jsx",
+          "language": "javascript",
+          "sizeLines": 96,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/layout/Sidebar.jsx",
+          "language": "javascript",
+          "sizeLines": 758,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/layout/SidebarToolbar.jsx",
+          "language": "javascript",
+          "sizeLines": 34,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/layout/UpdateBanner.jsx",
+          "language": "javascript",
+          "sizeLines": 39,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/markdown/MarkdownRenderer.jsx",
+          "language": "javascript",
+          "sizeLines": 214,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/settings/FontSelector.jsx",
+          "language": "javascript",
+          "sizeLines": 89,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/settings/MemorySection.jsx",
+          "language": "javascript",
+          "sizeLines": 166,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/settings/ThemeSelector.jsx",
+          "language": "javascript",
+          "sizeLines": 151,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/Avatar.jsx",
+          "language": "javascript",
+          "sizeLines": 63,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/Chip.jsx",
+          "language": "javascript",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/ErrorBanner.jsx",
+          "language": "javascript",
+          "sizeLines": 33,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/Modal.jsx",
+          "language": "javascript",
+          "sizeLines": 99,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "frontend/src/components/chat/MessageList.jsx": [],
+        "frontend/src/components/chat/ModelAvatar.jsx": [],
+        "frontend/src/components/chat/ModelSelector.jsx": [],
+        "frontend/src/components/chat/SearchStatus.jsx": [],
+        "frontend/src/components/chat/SourceCitations.jsx": [],
+        "frontend/src/components/chat/VoiceSettings.jsx": [],
+        "frontend/src/components/chat/VoiceStatusIndicator.jsx": [],
+        "frontend/src/components/gallery/GalleryView.jsx": [],
+        "frontend/src/components/imagegen/InspirationPanel.jsx": [],
+        "frontend/src/components/imagegen/PromptToolsModal.jsx": [],
+        "frontend/src/components/layout/ChatContextMenu.jsx": [],
+        "frontend/src/components/layout/IndexRouteGuard.jsx": [],
+        "frontend/src/components/layout/MainLayout.jsx": [],
+        "frontend/src/components/layout/MoveToFolderModal.jsx": [],
+        "frontend/src/components/layout/Sidebar.jsx": [],
+        "frontend/src/components/layout/SidebarToolbar.jsx": [],
+        "frontend/src/components/layout/UpdateBanner.jsx": [],
+        "frontend/src/components/markdown/MarkdownRenderer.jsx": [],
+        "frontend/src/components/settings/FontSelector.jsx": [],
+        "frontend/src/components/settings/MemorySection.jsx": [],
+        "frontend/src/components/settings/ThemeSelector.jsx": [],
+        "frontend/src/components/ui/Avatar.jsx": [],
+        "frontend/src/components/ui/Chip.jsx": [],
+        "frontend/src/components/ui/ErrorBanner.jsx": [],
+        "frontend/src/components/ui/Modal.jsx": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 9,
+      "files": [
+        {
+          "path": "frontend/src/components/ui/ProviderBadge.jsx",
+          "language": "javascript",
+          "sizeLines": 72,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/ProviderLogo.jsx",
+          "language": "javascript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/Radio.jsx",
+          "language": "javascript",
+          "sizeLines": 48,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/Switch.jsx",
+          "language": "javascript",
+          "sizeLines": 97,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/ThemeToggle.jsx",
+          "language": "javascript",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/ToolbarGroup.jsx",
+          "language": "javascript",
+          "sizeLines": 24,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/UserMenu.jsx",
+          "language": "javascript",
+          "sizeLines": 82,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/button.jsx",
+          "language": "javascript",
+          "sizeLines": 200,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/dropdown.jsx",
+          "language": "javascript",
+          "sizeLines": 43,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/link.jsx",
+          "language": "javascript",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/text.jsx",
+          "language": "javascript",
+          "sizeLines": 40,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ui/textarea.jsx",
+          "language": "javascript",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/constants/voiceStateConfig.js",
+          "language": "javascript",
+          "sizeLines": 34,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/queryKeys.js",
+          "language": "javascript",
+          "sizeLines": 33,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useChat.js",
+          "language": "javascript",
+          "sizeLines": 89,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useChatActions.js",
+          "language": "javascript",
+          "sizeLines": 60,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useChatNavigation.js",
+          "language": "javascript",
+          "sizeLines": 18,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useChatPersistence.js",
+          "language": "javascript",
+          "sizeLines": 50,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useChatStream.js",
+          "language": "javascript",
+          "sizeLines": 184,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useChatVoice.js",
+          "language": "javascript",
+          "sizeLines": 51,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useChatsQuery.js",
+          "language": "javascript",
+          "sizeLines": 313,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useFileDragDrop.js",
+          "language": "javascript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useFileUploader.js",
+          "language": "javascript",
+          "sizeLines": 73,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useFolders.js",
+          "language": "javascript",
+          "sizeLines": 193,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useImageGallery.js",
+          "language": "javascript",
+          "sizeLines": 50,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "frontend/src/components/ui/ProviderBadge.jsx": [],
+        "frontend/src/components/ui/ProviderLogo.jsx": [],
+        "frontend/src/components/ui/Radio.jsx": [],
+        "frontend/src/components/ui/Switch.jsx": [],
+        "frontend/src/components/ui/ThemeToggle.jsx": [],
+        "frontend/src/components/ui/ToolbarGroup.jsx": [],
+        "frontend/src/components/ui/UserMenu.jsx": [],
+        "frontend/src/components/ui/button.jsx": [],
+        "frontend/src/components/ui/dropdown.jsx": [],
+        "frontend/src/components/ui/link.jsx": [],
+        "frontend/src/components/ui/text.jsx": [],
+        "frontend/src/components/ui/textarea.jsx": [],
+        "frontend/src/constants/voiceStateConfig.js": [],
+        "frontend/src/hooks/queryKeys.js": [],
+        "frontend/src/hooks/useChat.js": [],
+        "frontend/src/hooks/useChatActions.js": [],
+        "frontend/src/hooks/useChatNavigation.js": [],
+        "frontend/src/hooks/useChatPersistence.js": [],
+        "frontend/src/hooks/useChatStream.js": [],
+        "frontend/src/hooks/useChatVoice.js": [],
+        "frontend/src/hooks/useChatsQuery.js": [],
+        "frontend/src/hooks/useFileDragDrop.js": [],
+        "frontend/src/hooks/useFileUploader.js": [],
+        "frontend/src/hooks/useFolders.js": [],
+        "frontend/src/hooks/useImageGallery.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 10,
+      "files": [
+        {
+          "path": "frontend/src/hooks/useImageGeneration.js",
+          "language": "javascript",
+          "sizeLines": 53,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useIsMobile.js",
+          "language": "javascript",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useKeyboardShortcuts.js",
+          "language": "javascript",
+          "sizeLines": 71,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useMemoryStatus.js",
+          "language": "javascript",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/usePromptTools.js",
+          "language": "javascript",
+          "sizeLines": 53,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useReturnToChat.js",
+          "language": "javascript",
+          "sizeLines": 25,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useSidebarState.js",
+          "language": "javascript",
+          "sizeLines": 69,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useUpdateCheck.js",
+          "language": "javascript",
+          "sizeLines": 76,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/useVoice.js",
+          "language": "javascript",
+          "sizeLines": 124,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/voice/useSpeechRecognition.js",
+          "language": "javascript",
+          "sizeLines": 103,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/voice/useTextToSpeech.js",
+          "language": "javascript",
+          "sizeLines": 93,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/hooks/voice/useVoiceSelection.js",
+          "language": "javascript",
+          "sizeLines": 58,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/adminClient.js",
+          "language": "javascript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/adminOnboarding.js",
+          "language": "javascript",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/api.js",
+          "language": "javascript",
+          "sizeLines": 24,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/authClient.js",
+          "language": "javascript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/chatSort.js",
+          "language": "javascript",
+          "sizeLines": 13,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/chatsClient.js",
+          "language": "javascript",
+          "sizeLines": 103,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/download.js",
+          "language": "javascript",
+          "sizeLines": 8,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/errorHandler.js",
+          "language": "javascript",
+          "sizeLines": 174,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/formatters.js",
+          "language": "javascript",
+          "sizeLines": 67,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/messageShape.js",
+          "language": "javascript",
+          "sizeLines": 18,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/messageUtils.js",
+          "language": "javascript",
+          "sizeLines": 65,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/providerUtils.js",
+          "language": "javascript",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/providersClient.js",
+          "language": "javascript",
+          "sizeLines": 76,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "frontend/src/hooks/useImageGeneration.js": [],
+        "frontend/src/hooks/useIsMobile.js": [],
+        "frontend/src/hooks/useKeyboardShortcuts.js": [],
+        "frontend/src/hooks/useMemoryStatus.js": [],
+        "frontend/src/hooks/usePromptTools.js": [],
+        "frontend/src/hooks/useReturnToChat.js": [],
+        "frontend/src/hooks/useSidebarState.js": [],
+        "frontend/src/hooks/useUpdateCheck.js": [],
+        "frontend/src/hooks/useVoice.js": [],
+        "frontend/src/hooks/voice/useSpeechRecognition.js": [],
+        "frontend/src/hooks/voice/useTextToSpeech.js": [],
+        "frontend/src/hooks/voice/useVoiceSelection.js": [],
+        "frontend/src/lib/adminClient.js": [],
+        "frontend/src/lib/adminOnboarding.js": [],
+        "frontend/src/lib/api.js": [],
+        "frontend/src/lib/authClient.js": [],
+        "frontend/src/lib/chatSort.js": [],
+        "frontend/src/lib/chatsClient.js": [],
+        "frontend/src/lib/download.js": [],
+        "frontend/src/lib/errorHandler.js": [],
+        "frontend/src/lib/formatters.js": [],
+        "frontend/src/lib/messageShape.js": [],
+        "frontend/src/lib/messageUtils.js": [],
+        "frontend/src/lib/providerUtils.js": [],
+        "frontend/src/lib/providersClient.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 11,
+      "files": [
+        {
+          "path": "frontend/src/lib/search.js",
+          "language": "javascript",
+          "sizeLines": 22,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/shiki.js",
+          "language": "javascript",
+          "sizeLines": 136,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/lib/tokenStats.js",
+          "language": "javascript",
+          "sizeLines": 39,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/main.jsx",
+          "language": "javascript",
+          "sizeLines": 8,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/pages/authenticated/Admin.jsx",
+          "language": "javascript",
+          "sizeLines": 94,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/pages/authenticated/Chat.jsx",
+          "language": "javascript",
+          "sizeLines": 91,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/pages/authenticated/Folder.jsx",
+          "language": "javascript",
+          "sizeLines": 335,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/pages/authenticated/Gallery.jsx",
+          "language": "javascript",
+          "sizeLines": 9,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/pages/authenticated/Import.jsx",
+          "language": "javascript",
+          "sizeLines": 326,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/pages/authenticated/Settings.jsx",
+          "language": "javascript",
+          "sizeLines": 193,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/pages/public/Login.jsx",
+          "language": "javascript",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/router.jsx",
+          "language": "javascript",
+          "sizeLines": 194,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/state/useAppSettings.js",
+          "language": "javascript",
+          "sizeLines": 40,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/state/useAuthState.js",
+          "language": "javascript",
+          "sizeLines": 62,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/state/useThemeStore.js",
+          "language": "javascript",
+          "sizeLines": 265,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/state/useUiState.js",
+          "language": "javascript",
+          "sizeLines": 68,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/utils/importConversation.js",
+          "language": "javascript",
+          "sizeLines": 98,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/utils/voice/browserSupport.js",
+          "language": "javascript",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/utils/voice/errorHandler.js",
+          "language": "javascript",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/vite.config.js",
+          "language": "javascript",
+          "sizeLines": 60,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/vitest.config.js",
+          "language": "javascript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/package.json",
+          "language": "json",
+          "sizeLines": 15,
+          "fileCategory": "config"
+        },
+        {
+          "path": "packages/shared/src/constants/config.js",
+          "language": "javascript",
+          "sizeLines": 82,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/database.js",
+          "language": "javascript",
+          "sizeLines": 9,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/export.js",
+          "language": "javascript",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "frontend/src/lib/search.js": [],
+        "frontend/src/lib/shiki.js": [],
+        "frontend/src/lib/tokenStats.js": [],
+        "frontend/src/main.jsx": [],
+        "frontend/src/pages/authenticated/Admin.jsx": [],
+        "frontend/src/pages/authenticated/Chat.jsx": [],
+        "frontend/src/pages/authenticated/Folder.jsx": [],
+        "frontend/src/pages/authenticated/Gallery.jsx": [],
+        "frontend/src/pages/authenticated/Import.jsx": [],
+        "frontend/src/pages/authenticated/Settings.jsx": [],
+        "frontend/src/pages/public/Login.jsx": [],
+        "frontend/src/router.jsx": [],
+        "frontend/src/state/useAppSettings.js": [],
+        "frontend/src/state/useAuthState.js": [],
+        "frontend/src/state/useThemeStore.js": [],
+        "frontend/src/state/useUiState.js": [],
+        "frontend/src/utils/importConversation.js": [],
+        "frontend/src/utils/voice/browserSupport.js": [],
+        "frontend/src/utils/voice/errorHandler.js": [],
+        "frontend/vite.config.js": [],
+        "frontend/vitest.config.js": [],
+        "packages/shared/package.json": [],
+        "packages/shared/src/constants/config.js": [],
+        "packages/shared/src/constants/database.js": [],
+        "packages/shared/src/constants/export.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 12,
+      "files": [
+        {
+          "path": "packages/shared/src/constants/files.js",
+          "language": "javascript",
+          "sizeLines": 179,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/folders.js",
+          "language": "javascript",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/imageGeneration.js",
+          "language": "javascript",
+          "sizeLines": 67,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/import.js",
+          "language": "javascript",
+          "sizeLines": 45,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/prompts.js",
+          "language": "javascript",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/providers.js",
+          "language": "javascript",
+          "sizeLines": 270,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/search.js",
+          "language": "javascript",
+          "sizeLines": 1,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/settings.js",
+          "language": "javascript",
+          "sizeLines": 76,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/shortcuts.js",
+          "language": "javascript",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/ui.js",
+          "language": "javascript",
+          "sizeLines": 53,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/constants/voice.js",
+          "language": "javascript",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/data/inspirationPrompts.js",
+          "language": "javascript",
+          "sizeLines": 827,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/data/languages.js",
+          "language": "javascript",
+          "sizeLines": 33,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/index.js",
+          "language": "javascript",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/types/chat.js",
+          "language": "javascript",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/types/database.js",
+          "language": "javascript",
+          "sizeLines": 17,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/types/models.js",
+          "language": "javascript",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/utils/formatters.js",
+          "language": "javascript",
+          "sizeLines": 33,
+          "fileCategory": "code"
+        },
+        {
+          "path": "packages/shared/src/utils/providerValidation.js",
+          "language": "javascript",
+          "sizeLines": 200,
+          "fileCategory": "code"
+        },
+        {
+          "path": "scripts/reset-admin-password.js",
+          "language": "javascript",
+          "sizeLines": 34,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/data/.gitkeep",
+          "language": "unknown",
+          "sizeLines": 2,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/app.js",
+          "language": "javascript",
+          "sizeLines": 78,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/index.js",
+          "language": "javascript",
+          "sizeLines": 43,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/init.js",
+          "language": "javascript",
+          "sizeLines": 92,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/jobly/ats.js",
+          "language": "javascript",
+          "sizeLines": 119,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "packages/shared/src/constants/files.js": [],
+        "packages/shared/src/constants/folders.js": [],
+        "packages/shared/src/constants/imageGeneration.js": [],
+        "packages/shared/src/constants/import.js": [],
+        "packages/shared/src/constants/prompts.js": [],
+        "packages/shared/src/constants/providers.js": [],
+        "packages/shared/src/constants/search.js": [],
+        "packages/shared/src/constants/settings.js": [],
+        "packages/shared/src/constants/shortcuts.js": [],
+        "packages/shared/src/constants/ui.js": [],
+        "packages/shared/src/constants/voice.js": [],
+        "packages/shared/src/data/inspirationPrompts.js": [],
+        "packages/shared/src/data/languages.js": [],
+        "packages/shared/src/index.js": [],
+        "packages/shared/src/types/chat.js": [],
+        "packages/shared/src/types/database.js": [],
+        "packages/shared/src/types/models.js": [],
+        "packages/shared/src/utils/formatters.js": [],
+        "packages/shared/src/utils/providerValidation.js": [],
+        "scripts/reset-admin-password.js": [],
+        "server/data/.gitkeep": [],
+        "server/src/app.js": [],
+        "server/src/index.js": [],
+        "server/src/init.js": [],
+        "server/src/jobly/ats.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 13,
+      "files": [
+        {
+          "path": "server/src/jobly/db.js",
+          "language": "javascript",
+          "sizeLines": 197,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/jobly/routes.js",
+          "language": "javascript",
+          "sizeLines": 146,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/chatgptImporter.js",
+          "language": "javascript",
+          "sizeLines": 168,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/claudeImporter.js",
+          "language": "javascript",
+          "sizeLines": 127,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/completion.js",
+          "language": "javascript",
+          "sizeLines": 201,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/concurrency.js",
+          "language": "javascript",
+          "sizeLines": 13,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/constants.js",
+          "language": "javascript",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db.js",
+          "language": "javascript",
+          "sizeLines": 100,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/audit.js",
+          "language": "javascript",
+          "sizeLines": 48,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/chats.js",
+          "language": "javascript",
+          "sizeLines": 285,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/files.js",
+          "language": "javascript",
+          "sizeLines": 121,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/folders.js",
+          "language": "javascript",
+          "sizeLines": 131,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/invites.js",
+          "language": "javascript",
+          "sizeLines": 58,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/memory.js",
+          "language": "javascript",
+          "sizeLines": 78,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/001_initial_schema.js",
+          "language": "javascript",
+          "sizeLines": 174,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/002_add_existing_columns.js",
+          "language": "javascript",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/003_message_files_junction.js",
+          "language": "javascript",
+          "sizeLines": 94,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/004_backfill_message_files_id.js",
+          "language": "javascript",
+          "sizeLines": 4,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/005_message_files_composite_pk.js",
+          "language": "javascript",
+          "sizeLines": 37,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/006_invites.js",
+          "language": "javascript",
+          "sizeLines": 17,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/007_add_last_active.js",
+          "language": "javascript",
+          "sizeLines": 23,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/008_add_file_favorites.js",
+          "language": "javascript",
+          "sizeLines": 6,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/009_add_model_image_to_image.js",
+          "language": "javascript",
+          "sizeLines": 6,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/migrations/index.js",
+          "language": "javascript",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/models.js",
+          "language": "javascript",
+          "sizeLines": 242,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "server/src/jobly/db.js": [],
+        "server/src/jobly/routes.js": [],
+        "server/src/lib/chatgptImporter.js": [],
+        "server/src/lib/claudeImporter.js": [],
+        "server/src/lib/completion.js": [],
+        "server/src/lib/concurrency.js": [],
+        "server/src/lib/constants.js": [],
+        "server/src/lib/db.js": [],
+        "server/src/lib/db/audit.js": [],
+        "server/src/lib/db/chats.js": [],
+        "server/src/lib/db/files.js": [],
+        "server/src/lib/db/folders.js": [],
+        "server/src/lib/db/invites.js": [],
+        "server/src/lib/db/memory.js": [],
+        "server/src/lib/db/migrations/001_initial_schema.js": [],
+        "server/src/lib/db/migrations/002_add_existing_columns.js": [],
+        "server/src/lib/db/migrations/003_message_files_junction.js": [],
+        "server/src/lib/db/migrations/004_backfill_message_files_id.js": [],
+        "server/src/lib/db/migrations/005_message_files_composite_pk.js": [],
+        "server/src/lib/db/migrations/006_invites.js": [],
+        "server/src/lib/db/migrations/007_add_last_active.js": [],
+        "server/src/lib/db/migrations/008_add_file_favorites.js": [],
+        "server/src/lib/db/migrations/009_add_model_image_to_image.js": [],
+        "server/src/lib/db/migrations/index.js": [],
+        "server/src/lib/db/models.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 14,
+      "files": [
+        {
+          "path": "server/src/lib/db/providers.js",
+          "language": "javascript",
+          "sizeLines": 74,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/settings.js",
+          "language": "javascript",
+          "sizeLines": 75,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/db/users.js",
+          "language": "javascript",
+          "sizeLines": 100,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/encryption.js",
+          "language": "javascript",
+          "sizeLines": 92,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/errorHandler.js",
+          "language": "javascript",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/export.js",
+          "language": "javascript",
+          "sizeLines": 112,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/fileUtils.js",
+          "language": "javascript",
+          "sizeLines": 378,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/httpStatus.js",
+          "language": "javascript",
+          "sizeLines": 13,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/imageGeneration.js",
+          "language": "javascript",
+          "sizeLines": 91,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/imageProviderFactory.js",
+          "language": "javascript",
+          "sizeLines": 251,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/imageValidation.js",
+          "language": "javascript",
+          "sizeLines": 99,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/memory.js",
+          "language": "javascript",
+          "sizeLines": 124,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/modelsdev.js",
+          "language": "javascript",
+          "sizeLines": 302,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/officeExtraction.js",
+          "language": "javascript",
+          "sizeLines": 264,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/promptEngineering.js",
+          "language": "javascript",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/providerErrors.js",
+          "language": "javascript",
+          "sizeLines": 43,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/providerFactory.js",
+          "language": "javascript",
+          "sizeLines": 143,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/requestUtils.js",
+          "language": "javascript",
+          "sizeLines": 23,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/search/fetchUrl.js",
+          "language": "javascript",
+          "sizeLines": 119,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/search/index.js",
+          "language": "javascript",
+          "sizeLines": 37,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/search/providers/brave.js",
+          "language": "javascript",
+          "sizeLines": 45,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/security.js",
+          "language": "javascript",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/ssrf.js",
+          "language": "javascript",
+          "sizeLines": 128,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/tools/fetchUrl.js",
+          "language": "javascript",
+          "sizeLines": 25,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/lib/tools/webSearch.js",
+          "language": "javascript",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "server/src/lib/db/providers.js": [],
+        "server/src/lib/db/settings.js": [],
+        "server/src/lib/db/users.js": [],
+        "server/src/lib/encryption.js": [],
+        "server/src/lib/errorHandler.js": [],
+        "server/src/lib/export.js": [],
+        "server/src/lib/fileUtils.js": [],
+        "server/src/lib/httpStatus.js": [],
+        "server/src/lib/imageGeneration.js": [],
+        "server/src/lib/imageProviderFactory.js": [],
+        "server/src/lib/imageValidation.js": [],
+        "server/src/lib/memory.js": [],
+        "server/src/lib/modelsdev.js": [],
+        "server/src/lib/officeExtraction.js": [],
+        "server/src/lib/promptEngineering.js": [],
+        "server/src/lib/providerErrors.js": [],
+        "server/src/lib/providerFactory.js": [],
+        "server/src/lib/requestUtils.js": [],
+        "server/src/lib/search/fetchUrl.js": [],
+        "server/src/lib/search/index.js": [],
+        "server/src/lib/search/providers/brave.js": [],
+        "server/src/lib/security.js": [],
+        "server/src/lib/ssrf.js": [],
+        "server/src/lib/tools/fetchUrl.js": [],
+        "server/src/lib/tools/webSearch.js": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 15,
+      "files": [
+        {
+          "path": "server/src/middleware/auth.js",
+          "language": "javascript",
+          "sizeLines": 79,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/middleware/rateLimiter.js",
+          "language": "javascript",
+          "sizeLines": 41,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/middleware/securityHeaders.js",
+          "language": "javascript",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/admin.js",
+          "language": "javascript",
+          "sizeLines": 243,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/auth.js",
+          "language": "javascript",
+          "sizeLines": 278,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/chats.js",
+          "language": "javascript",
+          "sizeLines": 554,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/export.js",
+          "language": "javascript",
+          "sizeLines": 22,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/files.js",
+          "language": "javascript",
+          "sizeLines": 268,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/folders.js",
+          "language": "javascript",
+          "sizeLines": 152,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/images.js",
+          "language": "javascript",
+          "sizeLines": 462,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/import.js",
+          "language": "javascript",
+          "sizeLines": 213,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/memory.js",
+          "language": "javascript",
+          "sizeLines": 58,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/models.js",
+          "language": "javascript",
+          "sizeLines": 307,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/providers.js",
+          "language": "javascript",
+          "sizeLines": 326,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/settings.js",
+          "language": "javascript",
+          "sizeLines": 82,
+          "fileCategory": "code"
+        },
+        {
+          "path": "server/src/routes/version.js",
+          "language": "javascript",
+          "sizeLines": 50,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "server/src/middleware/auth.js": [],
+        "server/src/middleware/rateLimiter.js": [],
+        "server/src/middleware/securityHeaders.js": [],
+        "server/src/routes/admin.js": [],
+        "server/src/routes/auth.js": [],
+        "server/src/routes/chats.js": [],
+        "server/src/routes/export.js": [],
+        "server/src/routes/files.js": [],
+        "server/src/routes/folders.js": [],
+        "server/src/routes/images.js": [],
+        "server/src/routes/import.js": [],
+        "server/src/routes/memory.js": [],
+        "server/src/routes/models.js": [],
+        "server/src/routes/providers.js": [],
+        "server/src/routes/settings.js": [],
+        "server/src/routes/version.js": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

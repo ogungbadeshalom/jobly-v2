@@ -11,6 +11,7 @@ import { filesRouter } from "./routes/files.js";
 import { modelsRouter } from "./routes/models.js";
 import { providersRouter } from "./routes/providers.js";
 import { settingsRouter } from "./routes/settings.js";
+import { createJoblyRouter } from "./jobly/routes.js";
 import { versionRouter } from "./routes/version.js";
 import { imagesRouter } from "./routes/images.js";
 import { importRouter } from "./routes/import.js";
@@ -73,6 +74,9 @@ export function createApp({ enableLogger = false } = {}) {
   app.route("/api/export", exportRouter);
   app.route("/api/folders", foldersRouter);
   app.route("/api/memory", memoryRouter);
+
+  // Jobly v2 domain: jobs, ATS pull, agent control, profile, gmail hook
+  app.route("/api/jobly", createJoblyRouter());
 
   return app;
 }

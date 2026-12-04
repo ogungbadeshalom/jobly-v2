@@ -116,21 +116,40 @@ export function createJoblyRouter({ jdb: injectedDb } = {}) {
     }
 
     // Non-blocking spawn (v1 contract): 202 + runId; child writes run-state.
-    // Phase 3 wires the real Midscene child; for now the runner module is
-    // loaded lazily so this file stays testable without Chrome.
     const { spawnAgentRun } = await import("./agent-spawn.js");
-    const { runId } = spawnAgentRun({ jobs: capped, profile, db: jdb });
-    return c.json(
-      { started: true, runId, total: capped.length, skipped },
-      202
-    );
+    const runId = `run-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
+    jdb.createRun(runId, capped.length);
+    const childJobs = capped.map((j) => ({
+      url: j.url, title: j.title, company: j.company, source: j.source,
+    }));
+    const { pid } = spawnAgentRun({
+      jobs: childJobs,
+      profile: {
+        fullName: profile.full_name,
+        email: profile.email,
+        phone: profile.phone,
+        linkedin: profile.linkedin,
+        github: profile.github,
+        doNotApplyDomains: doNotApply,
+        dailyCap: cap,
+        submit: !!profile.submit_enabled,
+      },
+      db: jdb,
+    });
+    return c.json({ started: true, runId, pid, total: capped.length, skipped }, 202);
   });
 
   joblyRouter.get("/agent/status", async (c) => {
-    // Reads the run-state file written by the child (v1 pattern) or the
-    // DB run row. Implementation lands with the runner port (Phase 3).
-    const runs = jdb.db.prepare("SELECT * FROM jobly_runs ORDER BY started_at DESC LIMIT 1").get();
-    return c.json({ run: runs ?? null });
+    const { readRunState } = await import("./agent-spawn.js");
+    const run = jdb.db
+      .prepare("SELECT * FROM jobly_runs ORDER BY started_at DESC LIMIT 1")
+      .get();
+    const stateFile = run ? readRunState(run.id) : null;
+    return c.json({
+      run: run ?? null,
+      // Child's live state (recentLog ring, current job, done/total) — v1 shape
+      state: stateFile,
+    });
   });
 
   joblyRouter.post("/agent/stop", async (c) => {
@@ -140,6 +159,42 @@ export function createJoblyRouter({ jdb: injectedDb } = {}) {
     stopAgentRun(runs.id);
     jdb.finishRun(runs.id, "stopped");
     return c.json({ ok: true, runId: runs.id });
+  });
+
+  // --- gmail verification-code hook (ported v1) ---
+
+  joblyRouter.get("/gmail/status", async (c) => {
+    const { default: gmailCodes } = await import("./gmail-codes.cjs");
+    return c.json(gmailCodes.status());
+  });
+
+  joblyRouter.get("/gmail/codes", async (c) => {
+    const { default: gmailCodes } = await import("./gmail-codes.cjs");
+    const minutes = Math.min(Number(c.req.query("minutes")) || 15, 60);
+    const r = await gmailCodes.fetchCodes({ minutes, limit: 15 });
+    return c.json(r);
+  });
+
+  const GmailConfigSchema = z.object({
+    user: z.string().email().optional(),
+    appPassword: z.string().min(8).max(64).optional(),
+  });
+
+  joblyRouter.post("/gmail/config", requireRole("admin"), async (c) => {
+    const { default: gmailCodes } = await import("./gmail-codes.cjs");
+    const { user, appPassword } = GmailConfigSchema.parse(await c.req.json());
+    const r = await gmailCodes.saveCreds({ user, appPassword });
+    return c.json(r);
+  });
+
+  joblyRouter.post("/gmail/test", async (c) => {
+    const { default: gmailCodes } = await import("./gmail-codes.cjs");
+    return c.json(await gmailCodes.testConnection());
+  });
+
+  joblyRouter.post("/gmail/clear", requireRole("admin"), async (c) => {
+    const { default: gmailCodes } = await import("./gmail-codes.cjs");
+    return c.json(gmailCodes.clearCreds());
   });
 
   return joblyRouter;

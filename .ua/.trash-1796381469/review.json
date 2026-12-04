@@ -1,0 +1,63 @@
+{
+  "issues": [],
+  "warnings": [
+    "Node 'config:frontend/jsconfig.json' has no edges (orphan)",
+    "Node 'file:frontend/src/styles/custom.css' has no edges (orphan)",
+    "Node 'file:frontend/src/styles/tailwind.css' has no edges (orphan)",
+    "Node 'file:scripts/reset-db.sh' has no edges (orphan)",
+    "Node 'file:scripts/size-report.sh' has no edges (orphan)",
+    "Node 'file:.prettierignore' has no edges (orphan)",
+    "Node 'file:frontend/public/sounds/.gitkeep' has no edges (orphan)",
+    "Node 'file:frontend/src/components/ui/textarea.jsx' has no edges (orphan)",
+    "Node 'file:frontend/src/constants/voiceStateConfig.js' has no edges (orphan)",
+    "Node 'file:frontend/src/lib/adminClient.js' has no edges (orphan)",
+    "Node 'file:frontend/src/lib/providersClient.js' has no edges (orphan)",
+    "Node 'file:frontend/src/pages/authenticated/Gallery.jsx' has no edges (orphan)",
+    "Node 'file:frontend/src/state/useUiState.js' has no edges (orphan)",
+    "Node 'config:packages/shared/package.json' has no edges (orphan)",
+    "Node 'file:packages/shared/src/constants/config.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/constants/database.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/constants/export.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/constants/folders.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/constants/search.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/constants/ui.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/constants/voice.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/data/inspirationPrompts.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/index.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/types/chat.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/types/database.js' has no edges (orphan)",
+    "Node 'file:packages/shared/src/types/models.js' has no edges (orphan)",
+    "Node 'file:server/data/.gitkeep' has no edges (orphan)"
+  ],
+  "stats": {
+    "totalNodes": 630,
+    "totalEdges": 858,
+    "totalLayers": 9,
+    "tourSteps": 11,
+    "nodeTypes": {
+      "config": 15,
+      "service": 3,
+      "document": 5,
+      "pipeline": 1,
+      "file": 221,
+      "function": 365,
+      "table": 18,
+      "class": 2
+    },
+    "edgeTypes": {
+      "depends_on": 9,
+      "deploys": 5,
+      "related": 3,
+      "configures": 8,
+      "documents": 10,
+      "triggers": 1,
+      "contains": 385,
+      "routes": 1,
+      "imports": 180,
+      "exports": 229,
+      "writes_to": 16,
+      "migrates": 7,
+      "calls": 4
+    }
+  }
+}
