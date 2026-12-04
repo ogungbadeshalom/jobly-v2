@@ -89,7 +89,7 @@ jobs:
       # Electron shell
       - name: Install electron deps
         working-directory: electron
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
 
       - name: Build + publish (Linux AppImage, Windows NSIS)
         working-directory: electron
