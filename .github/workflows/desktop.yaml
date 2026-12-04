@@ -9,6 +9,9 @@ concurrency:
   group: jobly-v2-desktop-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: write
+
 jobs:
   desktop:
     runs-on: ubuntu-latest
