@@ -62,6 +62,6 @@
         "repo": "jobly-v2"
       }
     ],
-    "afterPack": "hooks/afterPack.js"
+    "afterPack": "hooks/afterPack.cjs"
   }
 }
