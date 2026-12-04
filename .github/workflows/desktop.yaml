@@ -62,7 +62,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           VER=$(node -p "require('./electron/package.json').version")
-          LATEST=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.tag_name // ""' 2>/dev/null | sed 's/^v//')
+          LATEST=$( (gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.tag_name // ""' 2>/dev/null || echo "") | sed 's/^v//')
           echo "building v$VER; live release: ${LATEST:-none}"
           if [ -z "$LATEST" ]; then echo "first build — gate passes"; exit 0; fi
           HI=$(printf '%s\n%s\n' "$VER" "$LATEST" | sort -V | tail -1)
