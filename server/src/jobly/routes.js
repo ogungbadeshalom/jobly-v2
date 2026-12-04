@@ -12,6 +12,11 @@ export function createJoblyRouter({ jdb: injectedDb } = {}) {
   const joblyRouter = new Hono();
   const jdb = injectedDb ?? new JoblyDb(); // same SQLite file as faster-chat's own db
 
+  // PUBLIC: the Electron shell's identity check polls this to confirm the
+  // server it spawned is actually answering (v1 waitForServer contract).
+  // Must stay unauthenticated — the shell has no session at boot time.
+  joblyRouter.get("/health", (c) => c.json({ ok: true, app: "jobly" }));
+
   joblyRouter.use("*", ensureSession);
 
   // --- jobs ---

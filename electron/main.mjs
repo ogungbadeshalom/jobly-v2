@@ -60,13 +60,15 @@ function waitForServer(url, timeoutMs = 300000) {
   const started = Date.now();
   return new Promise((resolve, reject) => {
     const ping = () => {
+      // Identity check: /api/jobly/health is public, jobly-specific, and
+      // only exists on OUR server. Verify the flag, not just a 200.
       http
-        .get(`${url}/api/jobly/jobs/stats`, (res) => {
+        .get(`${url}/api/jobly/health`, (res) => {
           let body = "";
           res.on("data", (d) => (body += d));
           res.on("end", () => {
             try {
-              if (res.statusCode < 500 && JSON.parse(body).stats !== undefined) return resolve();
+              if (res.statusCode < 500 && JSON.parse(body).ok === true) return resolve();
             } catch {}
             retry();
           });
@@ -173,34 +175,41 @@ async function ensureLocalAuth(baseUrl) {
     fs.writeFileSync(credPath, JSON.stringify(creds, null, 2));
   }
 
-  const tryLogin = () =>
-    fetch(`${baseUrl}/api/auth/login`, {
+  const tryLogin = async () => {
+    // The session id rides ONLY in the Set-Cookie header — the JSON body has
+    // just {user, session:{expiresAt}} (v2 bug found in local debug: reading
+    // sess.id from the body always failed → login page for every consumer).
+    const res = await fetch(`${baseUrl}/api/auth/login`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(creds),
-    }).then((r) => (r.ok ? r.json() : null));
+    });
+    if (!res.ok) return null;
+    const cookies = res.headers.getSetCookie?.() || [res.headers.get("set-cookie") || ""];
+    const sc = cookies.find((c) => c.startsWith("session="));
+    if (!sc) return null;
+    const value = sc.split(";")[0].slice("session=".length);
+    const expMatch = sc.match(/Expires=([^;]+)/i);
+    return { value, expires: expMatch ? new Date(expMatch[1]) : null };
+  };
 
-  let session = await tryLogin();
-  if (!session) {
+  let cookie = await tryLogin();
+  if (!cookie) {
     // Register (works only for the first user — exactly what we want)
     await fetch(`${baseUrl}/api/auth/register`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(creds),
     }).catch(() => {});
-    session = await tryLogin();
+    cookie = await tryLogin();
   }
 
-  // Extract the session cookie and inject it into the window's session.
-  // faster-chat sets it via Set-Cookie on /api/auth/login.
-  const sess = session?.session;
-  if (sess?.expiresAt) {
-    const expiry = new Date(sess.expiresAt);
+  if (cookie?.value) {
     await mainWindow.webContents.session.cookies.set({
       url: baseUrl,
       name: "session",
-      value: sess.id || sess.sessionId || "",
-      expirationDate: expiry.getTime() / 1000,
+      value: cookie.value,
+      ...(cookie.expires ? { expirationDate: cookie.expires.getTime() / 1000 } : {}),
       httpOnly: true,
       sameSite: "lax",
     });

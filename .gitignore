@@ -78,3 +78,5 @@ next-env.d.ts
 *.njsproj
 *.sln
 *.sw?
+server/bun/
+server/frontend-dist/
